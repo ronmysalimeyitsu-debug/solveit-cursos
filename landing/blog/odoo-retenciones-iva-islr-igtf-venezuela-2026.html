@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Retenciones IVA, ISLR e IGTF en Odoo Venezuela | SolveIT</title>
+  <meta name="description" content="Cómo manejar en Odoo las retenciones de IVA e ISLR y el IGTF por pagos en divisas, con comprobantes y libros listos para el SENIAT."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="/blog/odoo-retenciones-iva-islr-igtf-venezuela-2026.html"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="/blog/odoo-retenciones-iva-islr-igtf-venezuela-2026.html"/>
+  <meta property="og:title" content="Retenciones IVA, ISLR e IGTF en Odoo Venezuela | SolveIT"/>
+  <meta property="og:description" content="Cómo manejar en Odoo las retenciones de IVA e ISLR y el IGTF por pagos en divisas, con comprobantes y libros listos para el SENIAT."/>
+  <meta property="og:image" content="/og-solveit.jpg"/>
+  <meta property="og:site_name" content="SolveIT Venezuela"/>
+  <meta property="article:published_time" content="2026-10-13"/>
+  <meta property="article:author" content="SolveIT Venezuela"/>
+  <meta property="article:section" content="ERP"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Retenciones de IVA, ISLR e IGTF en Odoo: cómo configurarlas para Venezuela en 2026",
+    "description": "Cómo manejar en Odoo las retenciones de IVA e ISLR y el IGTF por pagos en divisas, con comprobantes y libros listos para el SENIAT.",
+    "author": {
+      "@type": "Organization",
+      "name": "SolveIT Venezuela",
+      "url": "https://solveitvzla.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SolveIT Venezuela",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "/og-solveit.jpg"
+      }
+    },
+    "datePublished": "2026-10-13",
+    "dateModified": "2026-10-13",
+    "url": "/blog/odoo-retenciones-iva-islr-igtf-venezuela-2026.html",
+    "inLanguage": "es",
+    "keywords": ["retenciones IVA ISLR Odoo Venezuela", "IGTF Odoo", "Odoo localización venezolana retenciones", "comprobante de retención Odoo", "IGTF pagos en divisas sistema contable", "SENIAT", "contribuyente especial Venezuela"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Odoo calcula las retenciones de IVA e ISLR en Venezuela?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Odoo base no incluye el cálculo automático de retenciones venezolanas. Sin embargo, con el módulo de localización venezolana desarrollado por partners certificados como SolveIT, el sistema calcula automáticamente las retenciones de IVA (75% o 100% según el caso) e ISLR según las tablas vigentes del SENIAT, aplicándolas en el momento de registrar facturas de proveedores."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo se registra el IGTF en Odoo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El IGTF (Impuesto a las Grandes Transacciones Financieras) del 3% sobre pagos en divisas se configura como un impuesto adicional en Odoo. Al registrar un pago en USD, el sistema aplica automáticamente el 3% y genera el asiento contable correspondiente, separando el monto del IGTF para su correcta declaración al SENIAT."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Odoo emite el comprobante de retención y el TXT del SENIAT?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Con la localización venezolana correctamente configurada, Odoo genera los comprobantes de retención de IVA e ISLR en formato PDF con todos los datos requeridos por el SENIAT. Además, exporta los archivos TXT para la carga en el portal fiscal, incluyendo el libro de compras, libro de ventas y las retenciones aplicadas durante el período."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué pasa con las retenciones si soy contribuyente especial?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Los contribuyentes especiales en Venezuela tienen obligaciones adicionales: retener el 100% del IVA (en lugar del 75%) y actuar como agentes de retención de ISLR. En Odoo, se configura el estatus de contribuyente especial en la ficha de la empresa, y el sistema automáticamente aplica los porcentajes correctos y genera los comprobantes con el número de agente de retención asignado por el SENIAT."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿La localización venezolana de Odoo viene incluida?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Odoo Community y Enterprise incluyen un módulo básico de localización venezolana con el plan de cuentas y algunos impuestos. Sin embargo, para manejar correctamente retenciones de IVA, ISLR, IGTF, comprobantes de retención y TXT del SENIAT, se requiere instalar módulos adicionales desarrollados por partners locales. SolveIT Venezuela ofrece estos módulos como parte de su implementación, con un costo aproximado de $200-$400 USD según la complejidad."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png"/>
+  <link rel="icon" sizes="any" href="/favicon.ico"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+  <meta name="theme-color" content="#282E6A"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../styles.css"/>
+  <link rel="stylesheet" href="blog.css"/>
+  <script defer src="/analytics.js"></script>
+</head>
+<body>
+
+<header id="header">
+<div class="container header-inner">
+  <a class="logo-wrap" href="/" style="display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font-family:var(--font-head)">
+    <span style="background:linear-gradient(135deg,var(--cyan-deep),var(--navy));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:1.15rem;font-weight:800;letter-spacing:-.02em">SOLVE<span style="-webkit-text-fill-color:var(--cyan)">IT</span></span>
+    <span style="color:var(--cyan);font-size:.62rem;font-weight:700;letter-spacing:.18em;margin-left:.15rem;border-left:1.5px solid rgba(0,176,240,.35);padding-left:.5rem">Venezuela</span>
+  </a>
+  <nav>
+    <a href="/#problemas">Problemas</a>
+    <a href="/#metodologia">Metodología</a>
+    <a href="/#casos">Casos</a>
+    <a href="/#precios">Planes</a>
+    <a href="#faq">FAQ</a>
+    <a href="/blog/" style="color:var(--cyan);font-weight:600">Blog</a>
+    <a class="nav-cta" href="/#contacto">Habla con nosotros</a>
+  </nav>
+  <button aria-label="Menú" class="hamburger" id="ham"><span></span><span></span><span></span></button>
+</div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <button class="close-nav" id="closeNav">✕</button>
+  <a class="mlink" href="/#problemas">Problemas</a>
+  <a class="mlink" href="/#metodologia">Metodología</a>
+  <a class="mlink" href="/#casos">Casos</a>
+  <a class="mlink" href="/#precios">Planes</a>
+  <a class="mlink" href="#faq">FAQ</a>
+  <a class="mlink" href="/blog/">Blog</a>
+  <a class="btn btn-cyan mlink" href="/#contacto" style="margin-top:.5rem">Habla con nosotros</a>
+</div>
+
+<main>
+<section class="blog-hero">
+  <div class="container blog-hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <a href="/blog/">Blog</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Retenciones IVA ISLR IGTF Odoo</span>
+    </div>
+    <span class="article-cat-tag">ERP</span>
+    <h1>Retenciones de IVA, ISLR e IGTF en Odoo: cómo configurarlas para Venezuela en 2026</h1>
+    <div class="article-meta" style="margin-top:1rem">
+      <span class="article-meta-author">SolveIT Venezuela</span>
+      <span>13 de octubre, 2026</span>
+      <span>8 min lectura</span>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="article-layout">
+    <article class="article-main">
+      <div class="article-prose">
+
+        <p>Si manejas una empresa en Venezuela y estás evaluando Odoo como tu ERP, probablemente te has preguntado: ¿este sistema puede manejar las retenciones de IVA, ISLR y el famoso IGTF? La respuesta corta es sí, pero con matices importantes que todo contador y gerente venezolano debe conocer antes de implementar.</p>
+
+        <p>En este artículo te explico exactamente cómo configurar Odoo para cumplir con las obligaciones tributarias del SENIAT, desde las retenciones básicas hasta la generación de los TXT que debes cargar en el portal fiscal cada mes.</p>
+
+        <h2 id="contexto-retenciones-venezuela">El contexto de las retenciones en Venezuela 2026</h2>
+
+        <p>Venezuela tiene uno de los sistemas de retenciones más complejos de América Latina. A diferencia de otros países donde el IVA se paga íntegramente al proveedor, aquí las empresas actúan como agentes de retención del SENIAT, descontando un porcentaje del impuesto y enterándolo directamente al fisco.</p>
+
+        <p>Las principales retenciones que debe manejar cualquier empresa venezolana son:</p>
+
+        <ul>
+          <li><strong>Retención de IVA:</strong> 75% del IVA facturado (100% si eres contribuyente especial o si el proveedor no está inscrito en el RIF)</li>
+          <li><strong>Retención de ISLR:</strong> Variable según el concepto de pago, desde 1% hasta 34% según la tabla del SENIAT</li>
+          <li><strong>IGTF:</strong> 3% sobre pagos realizados en divisas (USD, euros) o criptomonedas</li>
+        </ul>
+
+        <p>El problema es que Odoo "de fábrica" no viene preparado para esto. Fue diseñado en Bélgica, donde el sistema tributario funciona completamente diferente. Por eso, las empresas venezolanas necesitan una <strong>localización específica</strong> que agregue estas funcionalidades.</p>
+
+        <h2 id="modulo-localizacion-venezolana">El módulo de localización venezolana para Odoo</h2>
+
+        <p>La localización venezolana de Odoo es un conjunto de módulos que adaptan el sistema a la normativa del SENIAT. No es un solo módulo, sino varios que trabajan en conjunto:</p>
+
+        <ul>
+          <li><strong>l10n_ve_withholding_iva:</strong> Calcula y registra las retenciones de IVA automáticamente</li>
+          <li><strong>l10n_ve_withholding_islr:</strong> Maneja las retenciones de ISLR con la tabla de conceptos actualizada</li>
+          <li><strong>l10n_ve_igtf:</strong> Aplica el 3% de IGTF en pagos en divisas</li>
+          <li><strong>l10n_ve_fiscal_reports:</strong> Genera los libros de compras, ventas y TXT del SENIAT</li>
+        </ul>
+
+        <div class="highlight-box">
+          <p><strong>Dato clave:</strong> Los módulos de localización venezolana no vienen incluidos en Odoo Community ni Enterprise. Debes adquirirlos a través de un partner certificado. El costo típico oscila entre $200 y $400 USD por el paquete completo, más la implementación.</p>
+        </div>
+
+        <p>En SolveIT Venezuela hemos desarrollado y refinado estos módulos durante años, adaptándolos a cada cambio normativo del SENIAT. Si necesitas una <a href="sistema-contable-homologado-seniat-venezuela-2026.html">solución contable homologada para Venezuela</a>, estos módulos son el punto de partida.</p>
+
+        <h2 id="configuracion-retenciones-iva">Cómo configurar las retenciones de IVA en Odoo</h2>
+
+        <p>Una vez instalado el módulo de retenciones de IVA, la configuración inicial requiere definir varios parámetros:</p>
+
+        <p><strong>1. Configurar la empresa como agente de retención:</strong> En Ajustes > Contabilidad, debes indicar si tu empresa es contribuyente especial o agente de retención ordinario. Esto determina si retienes 75% o 100% del IVA.</p>
+
+        <p><strong>2. Clasificar a tus proveedores:</strong> Cada proveedor en Odoo debe tener configurado su tipo de contribuyente (ordinario, especial, no inscrito). El sistema usa esta información para aplicar el porcentaje correcto.</p>
+
+        <p><strong>3. Definir las cuentas contables:</strong> Necesitas configurar las cuentas donde se registrarán las retenciones por pagar y las retenciones efectuadas. Típicamente usamos cuentas del grupo 2.1.4.XX para pasivos tributarios.</p>
+
+        <blockquote>
+          <p>"El error más común que vemos en empresas venezolanas es no clasificar correctamente a los proveedores desde el inicio. Después terminas con retenciones mal calculadas y un dolor de cabeza monumental al momento de declarar."</p>
+          <cite>— Equipo SolveIT Venezuela</cite>
+        </blockquote>
+
+        <p>Cuando registras una factura de proveedor, el sistema automáticamente calcula la retención de IVA y crea un asiento contable separado. El flujo queda así:</p>
+
+        <ol>
+          <li>Registras factura de proveedor por Bs. 1.000 + IVA 16% = Bs. 1.160</li>
+          <li>Odoo calcula retención IVA: Bs. 160 × 75% = Bs. 120</li>
+          <li>Al pagar, solo transfieres Bs. 1.040 al proveedor (1.160 - 120)</li>
+          <li>Los Bs. 120 quedan en cuenta de retención IVA por pagar al SENIAT</li>
+        </ol>
+
+        <h2 id="configuracion-retenciones-islr">Configuración de retenciones de ISLR</h2>
+
+        <p>Las retenciones de ISLR en Venezuela son más complejas porque dependen del concepto de pago. No es lo mismo pagarle a un abogado (34% sobre honorarios profesionales) que a un proveedor de mercancía (1% sobre compras).</p>
+
+        <p>El módulo de ISLR para Odoo Venezuela incluye la tabla completa de conceptos según la Providencia Administrativa del SENIAT, actualizada a 2026. Los porcentajes más comunes que manejamos son:</p>
+
+        <ul>
+          <li>Compra de bienes: 1% sobre montos mayores a 25 UT</li>
+          <li>Servicios profesionales (persona natural): 34%</li>
+          <li>Servicios profesionales (persona jurídica): 5%</li>
+          <li>Alquileres de inmuebles: 3%</li>
+          <li>Comisiones mercantiles: 5%</li>
+          <li>Publicidad y propaganda: 5%</li>
+        </ul>
+
+        <p>En Odoo, cada factura de proveedor debe tener asignado un "concepto de retención ISLR". El sistema entonces aplica automáticamente el porcentaje correspondiente y genera el comprobante de retención.</p>
+
+        <p>Para empresas que manejan volúmenes altos de facturación, esto representa un ahorro enorme de tiempo. Sin automatización, un contador puede pasar horas calculando retenciones manualmente y generando comprobantes en Word.</p>
+
+        <h2 id="igtf-pagos-divisas">El IGTF: retención en pagos con divisas</h2>
+
+        <p>El IGTF (Impuesto a las Grandes Transacciones Financieras) del 3% es una realidad ineludible para las empresas venezolanas que operan en dólares. Desde que entró en vigencia, todo pago realizado en USD, euros o criptomonedas está gravado con este impuesto.</p>
+
+        <p>En la práctica venezolana, donde la mayoría de transacciones B2B se hacen en dólares (pagos Zelle, transferencias bancarias en USD, pagos por PayPal), el IGTF representa un costo adicional significativo que debe estar correctamente registrado en la contabilidad.</p>
+
+        <p>El módulo de IGTF para Odoo funciona así:</p>
+
+        <ol>
+          <li>Configuras los métodos de pago en divisas (Zelle, transferencia USD, etc.)</li>
+          <li>Cuando registras un pago usando esos métodos, el sistema aplica automáticamente el 3%</li>
+          <li>Se genera un asiento contable separado para el IGTF</li>
+          <li>El impuesto queda registrado para su inclusión en la declaración mensual</li>
+        </ol>
+
+        <div class="highlight-box">
+          <p><strong>Ejemplo práctico:</strong> Si pagas una factura de $1.000 USD vía Zelle, el IGTF es $30 USD. En Odoo, el sistema registra el pago de $1.000 al proveedor más $30 como gasto de IGTF por pagar al SENIAT.</p>
+        </div>
+
+        <p>Esto es especialmente importante para empresas que facturan en bolívares pero pagan a proveedores en dólares — una situación extremadamente común en Venezuela donde los precios se manejan en USD pero la facturación formal sigue siendo en Bs.</p>
+
+        <h2 id="comprobantes-txt-seniat">Comprobantes de retención y TXT del SENIAT</h2>
+
+        <p>Una de las mayores ventajas de tener Odoo correctamente configurado para Venezuela es la generación automática de documentos fiscales:</p>
+
+        <p><strong>Comprobantes de retención:</strong> Cada vez que aplicas una retención de IVA o ISLR, Odoo genera un PDF con el formato exigido por el SENIAT. Este documento incluye:</p>
+
+        <ul>
+          <li>Número de comprobante correlativo</li>
+          <li>Datos del agente de retención (tu empresa)</li>
+          <li>Datos del sujeto retenido (proveedor)</li>
+          <li>Número de factura y monto base</li>
+          <li>Monto de IVA/ISLR retenido</li>
+          <li>Fecha de retención</li>
+        </ul>
+
+        <p><strong>Archivos TXT para el portal SENIAT:</strong> Al cierre de cada período, el módulo de reportes fiscales exporta los archivos en el formato exacto que requiere el portal del SENIAT:</p>
+
+        <ul>
+          <li>TXT de libro de compras</li>
+          <li>TXT de libro de ventas</li>
+          <li>TXT de retenciones de IVA practicadas</li>
+          <li>TXT de retenciones de ISLR</li>
+        </ul>
+
+        <p>Esto elimina el trabajo tedioso de armar estos archivos manualmente en Excel — un proceso que típicamente consume 2-3 horas mensuales del contador y está propenso a errores.</p>
+
+        <p>Si también necesitas integrar la <a href="odoo-facturacion-electronica-seniat-venezuela-2026.html">facturación electrónica del SENIAT</a>, Odoo puede manejar todo el ciclo fiscal desde un solo sistema.</p>
+
+        <div class="article-cta-box">
+          <h3>¿Necesitas configurar retenciones en Odoo para tu empresa venezolana?</h3>
+          <p>En SolveIT Venezuela somos implementadores certificados de Odoo con más de 5 años de experiencia en localización tributaria venezolana. Te ayudamos a configurar retenciones de IVA, ISLR, IGTF y todos los reportes del SENIAT.</p>
+          <a class="btn btn-cyan" href="/#contacto">Solicitar consultoría gratuita</a>
+        </div>
+
+        <h2 id="contribuyente-especial">Consideraciones especiales para contribuyentes especiales</h2>
+
+        <p>Si tu empresa está calificada como contribuyente especial por el SENIAT, las obligaciones de retención son más estrictas. En Odoo, la configuración cambia en varios aspectos:</p>
+
+        <p><strong>Retención de IVA al 100%:</strong> Los contribuyentes especiales deben retener la totalidad del IVA, no solo el 75%. El módulo detecta automáticamente esta condición y aplica el porcentaje correcto.</p>
+
+        <p><strong>Obligación de retener ISLR:</strong> Debes actuar como agente de retención de ISLR para todos tus proveedores, sin importar el monto. Odoo aplica las retenciones automáticamente en cada factura.</p>
+
+        <p><strong>Calendario de enteramiento:</strong> Los contribuyentes especiales tienen fechas específicas de pago según su número de RIF. El sistema puede configurarse para generar alertas antes del vencimiento.</p>
+
+        <p>El costo de implementar Odoo con localización completa para un contribuyente especial en Venezuela típicamente oscila entre $800 y $1.500 USD, incluyendo los módulos, configuración inicial y capacitación del equipo contable.</p>
+
+        <h2 id="faq">Preguntas frecuentes sobre retenciones en Odoo Venezuela</h2>
+
+        <h3>¿Odoo calcula las retenciones de IVA e ISLR en Venezuela?</h3>
+        <p>Odoo base no incluye el cálculo automático de retenciones venezolanas. Necesitas instalar módulos de localización desarrollados por partners certificados. Con estos módulos, el sistema calcula automáticamente las retenciones de IVA (75% o 100%) e ISLR según las tablas del SENIAT, aplicándolas al momento de registrar facturas de proveedores. En SolveIT Venezuela ofrecemos estos módulos como parte de nuestra implementación estándar.</p>
+
+        <h3>¿Cómo se registra el IGTF en Odoo?</h3>
+        <p>El IGTF del 3% se configura como un impuesto adicional asociado a métodos de pago en divisas (Zelle, transferencia USD, PayPal). Cuando registras un pago usando estos métodos, Odoo aplica automáticamente el 3% y genera el asiento contable correspondiente. El monto del IGTF queda separado en una cuenta específica para facilitar su declaración al SENIAT.</p>
+
+        <h3>¿Odoo emite el comprobante de retención y el TXT del SENIAT?</h3>
+        <p>Sí, con la localización venezolana correctamente configurada. Los comprobantes de retención se generan en PDF con todos los datos requeridos: número correlativo, datos del agente y del retenido, base imponible y monto retenido. Los archivos TXT para el portal SENIAT (libros de compras, ventas y retenciones) se exportan automáticamente al cierre de cada período.</p>
+
+        <h3>¿Qué pasa con las retenciones si soy contribuyente especial?</h3>
+        <p>Los contribuyentes especiales tienen configuraciones adicionales en Odoo: retención de IVA al 100% (no 75%), obligación de retener ISLR en todos los pagos, y el número de agente de retención se imprime en los comprobantes. El sistema detecta automáticamente el estatus de contribuyente especial y aplica las reglas correspondientes.</p>
+
+        <h3>¿La localización venezolana de Odoo viene incluida?</h3>
+        <p>Odoo incluye un módulo básico de localización venezolana con el plan de cuentas estándar. Sin embargo, para manejar retenciones de IVA, ISLR, IGTF, comprobantes y TXT del SENIAT, necesitas módulos adicionales. Estos módulos tienen un costo aproximado de $200-$400 USD y requieren configuración profesional para funcionar correctamente con tu estructura empresarial.</p>
+
+        <h2 id="conclusion">Conclusión: Odoo sí funciona para retenciones en Venezuela</h2>
+
+        <p>Implementar Odoo para manejar las obligaciones tributarias venezolanas es totalmente viable, pero requiere la localización adecuada y una configuración profesional. No es simplemente instalar el software y empezar a trabajar — hay un proceso de adaptación necesario para cumplir con las normativas del SENIAT.</p>
+
+        <p>Las ventajas son claras: automatización de cálculos que antes se hacían en Excel, generación de comprobantes con un clic, exportación de TXT lista para cargar en el portal fiscal, y trazabilidad completa de cada retención practicada.</p>
+
+        <p>Si estás evaluando Odoo para tu empresa en Venezuela, asegúrate de trabajar con un partner que conozca profundamente la normativa tributaria local. La diferencia entre una implementación exitosa y un dolor de cabeza perpetuo está en esos detalles de configuración que solo conoce quien ha navegado el sistema fiscal venezolano durante años.</p>
+
+      </div>
+    </article>
+
+    <aside class="article-sidebar">
+      <div class="sidebar-card">
+        <h4>En este artículo</h4>
+        <nav class="toc-list">
+          <a href="#contexto-retenciones-venezuela">Contexto de retenciones en Venezuela</a>
+          <a href="#modulo-localizacion-venezolana">Módulo de localización venezolana</a>
+          <a href="#configuracion-retenciones-iva">Configurar retenciones de IVA</a>
+          <a href="#configuracion-retenciones-islr">Configurar retenciones de ISLR</a>
+          <a href="#igtf-pagos-divisas">El IGTF en pagos con divisas</a>
+          <a href="#comprobantes-txt-seniat">Comprobantes y TXT del SENIAT</a>
+          <a href="#contribuyente-especial">Contribuyentes especiales</a>
+          <a href="#faq">Preguntas frecuentes</a>
+          <a href="#conclusion">Conclusión</a>
+        </nav>
+      </div>
+      <div class="sidebar-card">
+        <h4>¿Listo para implementarlo?</h4>
+        <p style="font-size:.82rem;color:var(--text-body);margin-bottom:1rem">Somos partners certificados en Venezuela. Agenda tu consultoría gratuita.</p>
+        <a class="btn btn-cyan" href="/#contacto" style="width:100%;text-align:center;display:block">Hablar con un experto</a>
+      </div>
+      <div class="sidebar-card">
+        <h4>Etiquetas</h4>
+        <div class="sidebar-tags">
+          <span class="sidebar-tag">Retenciones IVA</span>
+          <span class="sidebar-tag">ISLR Venezuela</span>
+          <span class="sidebar-tag">IGTF</span>
+          <span class="

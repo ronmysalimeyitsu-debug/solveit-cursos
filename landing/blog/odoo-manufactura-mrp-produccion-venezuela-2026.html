@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Odoo Manufactura (MRP) en Venezuela: de la orden de producción al costo real del producto | SolveIT Venezuela</title>
+  <meta name="description" content="Cómo usan Odoo MRP las empresas manufactureras venezolanas: listas de materiales, órdenes de producción, control de mermas y cálculo del costo real cuando los insumos cambian de precio cada semana."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="/blog/odoo-manufactura-mrp-produccion-venezuela-2026.html"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="/blog/odoo-manufactura-mrp-produccion-venezuela-2026.html"/>
+  <meta property="og:title" content="Odoo Manufactura (MRP) en Venezuela: de la orden de producción al costo real del producto"/>
+  <meta property="og:description" content="Cómo usan Odoo MRP las empresas manufactureras venezolanas: listas de materiales, órdenes de producción, control de mermas y cálculo del costo real cuando los insumos cambian de precio cada semana."/>
+  <meta property="og:image" content="/og-solveit.jpg"/>
+  <meta property="og:site_name" content="SolveIT Venezuela"/>
+  <meta property="article:published_time" content="2026-09-11"/>
+  <meta property="article:author" content="SolveIT Venezuela"/>
+  <meta property="article:section" content="ERP"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Odoo Manufactura (MRP) en Venezuela: de la orden de producción al costo real del producto",
+    "description": "Cómo usan Odoo MRP las empresas manufactureras venezolanas: listas de materiales, órdenes de producción, control de mermas y cálculo del costo real cuando los insumos cambian de precio cada semana.",
+    "author": {
+      "@type": "Organization",
+      "name": "SolveIT Venezuela",
+      "url": "https://solveitvzla.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SolveIT Venezuela",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "/og-solveit.jpg"
+      }
+    },
+    "datePublished": "2026-09-11",
+    "dateModified": "2026-09-11",
+    "url": "/blog/odoo-manufactura-mrp-produccion-venezuela-2026.html",
+    "inLanguage": "es",
+    "keywords": ["Odoo manufactura Venezuela", "software de produccion Venezuela", "MRP empresas venezolanas", "control de produccion Venezuela", "costeo de produccion Odoo"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Odoo sirve para una fábrica pequeña en Venezuela?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Absolutamente. Odoo Community es gratuito y permite gestionar listas de materiales, órdenes de producción y control de inventario básico. Para una fábrica pequeña venezolana con 5-15 empleados, es perfectamente viable comenzar con Community y migrar a Enterprise cuando el volumen lo justifique. El costo de implementación básica oscila entre $800 y $1,500 USD dependiendo de la complejidad."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo calcula Odoo el costo de producción con precios variables?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Odoo ofrece tres métodos de costeo: costo estándar, costo promedio (AVCO) y FIFO. Para Venezuela, donde los precios de insumos pueden variar semanalmente, recomendamos AVCO o FIFO ya que recalculan automáticamente el costo unitario cada vez que entra mercancía a nuevo precio. Esto es crítico cuando compras materia prima en USD y los precios fluctúan constantemente."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Odoo MRP maneja mermas y subproductos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. En las listas de materiales puedes configurar porcentajes de merma esperada por componente, y el sistema ajustará automáticamente las cantidades requeridas. También puedes registrar subproductos que se generan durante la producción, asignándoles un valor de recuperación que reduce el costo del producto principal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Se puede planificar la producción por capacidad en Odoo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, pero esta funcionalidad avanzada requiere Odoo Enterprise con el módulo MRP Workorder. Permite definir centros de trabajo con capacidad limitada, tiempos de operación y calendarios. El planificador automático programa las órdenes respetando estas restricciones. Para fábricas venezolanas medianas, es una inversión que típicamente se recupera en 6-8 meses por la reducción de tiempos muertos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Odoo Manufactura requiere la versión Enterprise?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No necesariamente. Odoo Community incluye MRP básico: listas de materiales, órdenes de producción y control de inventario. Enterprise añade funcionalidades avanzadas como planificación por capacidad, control de calidad integrado, mantenimiento preventivo y reportes PLM. Para una PyME manufacturera venezolana que recién comienza, Community suele ser suficiente. Enterprise cobra aproximadamente $31.10 USD/usuario/mes."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png"/>
+  <link rel="icon" sizes="any" href="/favicon.ico"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+  <meta name="theme-color" content="#282E6A"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../styles.css"/>
+  <link rel="stylesheet" href="blog.css"/>
+  <script defer src="/analytics.js"></script>
+</head>
+<body>
+
+<header id="header">
+<div class="container header-inner">
+  <a class="logo-wrap" href="/" style="display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font-family:var(--font-head)">
+    <span style="background:linear-gradient(135deg,var(--cyan-deep),var(--navy));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:1.15rem;font-weight:800;letter-spacing:-.02em">SOLVE<span style="-webkit-text-fill-color:var(--cyan)">IT</span></span>
+    <span style="color:var(--cyan);font-size:.62rem;font-weight:700;letter-spacing:.18em;margin-left:.15rem;border-left:1.5px solid rgba(0,176,240,.35);padding-left:.5rem">Venezuela</span>
+  </a>
+  <nav>
+    <a href="/#problemas">Problemas</a>
+    <a href="/#metodologia">Metodología</a>
+    <a href="/#casos">Casos</a>
+    <a href="/#precios">Planes</a>
+    <a href="#faq">FAQ</a>
+    <a href="/blog/" style="color:var(--cyan);font-weight:600">Blog</a>
+    <a class="nav-cta" href="/#contacto">Habla con nosotros</a>
+  </nav>
+  <button aria-label="Menú" class="hamburger" id="ham"><span></span><span></span><span></span></button>
+</div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <button class="close-nav" id="closeNav">✕</button>
+  <a class="mlink" href="/#problemas">Problemas</a>
+  <a class="mlink" href="/#metodologia">Metodología</a>
+  <a class="mlink" href="/#casos">Casos</a>
+  <a class="mlink" href="/#precios">Planes</a>
+  <a class="mlink" href="#faq">FAQ</a>
+  <a class="mlink" href="/blog/">Blog</a>
+  <a class="btn btn-cyan mlink" href="/#contacto" style="margin-top:.5rem">Habla con nosotros</a>
+</div>
+
+<main>
+<section class="blog-hero">
+  <div class="container blog-hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <a href="/blog/">Blog</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Odoo MRP Manufactura Venezuela</span>
+    </div>
+    <span class="article-cat-tag">ERP</span>
+    <h1>Odoo Manufactura (MRP) en Venezuela: de la orden de producción al costo real del producto</h1>
+    <div class="article-meta" style="margin-top:1rem">
+      <span class="article-meta-author">SolveIT Venezuela</span>
+      <span>11 de septiembre, 2026</span>
+      <span>8 min lectura</span>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="article-layout">
+    <article class="article-main">
+      <div class="article-prose">
+
+        <p>Si tienes una fábrica en Venezuela —ya sea de alimentos, plásticos, textiles o metalmecánica— sabes que el mayor dolor de cabeza no es producir: es saber cuánto te cuesta realmente cada unidad cuando los precios de los insumos cambian cada semana. Odoo MRP (Manufacturing Resource Planning) te permite controlar todo el ciclo productivo, desde la lista de materiales hasta el costo real del producto terminado, adaptándose a la realidad económica venezolana donde el dólar manda y la planificación es supervivencia.</p>
+
+        <h2 id="que-es-odoo-mrp">¿Qué es Odoo MRP y por qué lo necesita tu fábrica venezolana?</h2>
+        <p>Odoo MRP es el módulo de manufactura del ERP Odoo que gestiona todo lo relacionado con producción: listas de materiales (BoM), órdenes de fabricación, rutas de producción, control de inventario en proceso y costeo de productos terminados. Para las empresas manufactureras venezolanas, este software de producción resuelve problemas críticos que Excel simplemente no puede manejar.</p>
+        <p>En Venezuela, donde muchas fábricas operan con materia prima importada pagada en USD, tener un sistema que recalcule automáticamente el costo del producto cada vez que entra un lote nuevo a diferente precio no es un lujo: es necesidad. El control de producción en Venezuela tiene desafíos únicos: proveedores que cambian precios sin previo aviso, cortes eléctricos que interrumpen procesos, y la necesidad de facturar en bolívares con costos calculados en dólares.</p>
+        <p>Odoo MRP integra la producción con inventario, compras y contabilidad, permitiendo que cuando produzcas 1,000 unidades de tu producto, el sistema sepa exactamente cuánto costó cada una —incluyendo materia prima, mano de obra y gastos indirectos— sin que tengas que hacer cálculos manuales en hojas de cálculo.</p>
+
+        <h2 id="listas-materiales-bom">Listas de materiales (BoM): la base de todo en manufactura</h2>
+        <p>La lista de materiales o Bill of Materials (BoM) es el corazón del MRP. Define exactamente qué componentes y en qué cantidades necesitas para fabricar un producto. En Odoo, puedes crear BoMs multinivel —un producto terminado que usa subcomponentes que a su vez tienen sus propias recetas de fabricación.</p>
+        <p>Para una empresa manufacturera venezolana, configurar correctamente las BoMs significa poder:</p>
+        <ul>
+          <li>Calcular automáticamente cuánta materia prima necesitas para un pedido específico</li>
+          <li>Generar órdenes de compra cuando el inventario de componentes baja del mínimo</li>
+          <li>Costear el producto terminado sumando el costo real de cada ingrediente</li>
+          <li>Configurar variantes (mismo producto en diferentes presentaciones o sabores)</li>
+        </ul>
+
+        <div class="highlight-box">
+          <p><strong>Tip SolveIT:</strong> En Venezuela recomendamos crear BoMs con porcentajes de merma realistas desde el inicio. Si produces alimentos y tu merma típica es 3%, configúralo en la BoM para que el sistema pida 103 kg cuando necesitas producir 100 kg de producto terminado.</p>
+        </div>
+
+        <h2 id="ordenes-produccion">Órdenes de producción: del pedido al producto terminado</h2>
+        <p>Una orden de producción en Odoo MRP es el documento que autoriza y controla la fabricación de un producto. Cuando un cliente venezolano te hace un pedido —probablemente por WhatsApp— puedes crear una orden de producción que reserva automáticamente la materia prima del inventario, asigna el trabajo a un centro de producción y actualiza el stock cuando terminas.</p>
+        <p>El flujo típico para empresas venezolanas es:</p>
+        <ol>
+          <li><strong>Confirmación:</strong> El sistema verifica disponibilidad de materiales y reserva componentes</li>
+          <li><strong>Producción:</strong> Los operarios ejecutan el trabajo siguiendo las instrucciones del sistema</li>
+          <li><strong>Control de calidad:</strong> (Opcional en Enterprise) Verificación antes de pasar a inventario</li>
+          <li><strong>Finalización:</strong> El producto terminado entra al almacén con su costo real calculado</li>
+        </ol>
+        <p>En contextos donde la electricidad puede fallar (realidad venezolana), Odoo permite guardar el progreso parcial de una orden de producción. Si produces 500 de 1,000 unidades y hay un corte, puedes registrar la producción parcial y continuar después sin perder trazabilidad.</p>
+
+        <h2 id="costeo-produccion-precios-variables">Costeo de producción cuando los precios cambian cada semana</h2>
+        <p>Este es quizás el tema más crítico para las MRP empresas venezolanas. Cuando compras harina a $0.85/kg una semana y la siguiente te llega a $0.92/kg, ¿cuánto cuesta realmente tu producto? Odoo ofrece tres métodos de valoración de inventario que impactan directamente el costeo de producción:</p>
+        <p><strong>Costo Estándar:</strong> Defines un precio fijo por componente y las variaciones van a cuentas contables separadas. Útil si quieres analizar desviaciones, pero peligroso en Venezuela donde los "estándares" quedan obsoletos rápidamente.</p>
+        <p><strong>Costo Promedio (AVCO):</strong> Cada vez que entra mercancía, el sistema recalcula el costo unitario promedio. Si tenías 100 kg a $0.85 y entran 50 kg a $0.92, el nuevo costo promedio será $0.87/kg. Es el método que más recomendamos para empresas venezolanas por su simplicidad y precisión razonable.</p>
+        <p><strong>FIFO (First In, First Out):</strong> Asume que usas primero la materia prima más antigua. Más preciso contablemente pero requiere trazabilidad por lotes. Ideal si manejas productos con fecha de vencimiento.</p>
+
+        <blockquote>
+          <p>"En Venezuela, el 80% de nuestros clientes manufactureros usan costo promedio. Les permite saber el costo real sin la complejidad de rastrear cada lote individualmente. Para el 20% que maneja alimentos perecederos o productos regulados, implementamos FIFO con trazabilidad completa."</p>
+          <cite>— Equipo SolveIT Venezuela</cite>
+        </blockquote>
+
+        <h2 id="mermas-subproductos">Control de mermas y subproductos en Odoo MRP</h2>
+        <p>Toda fábrica tiene desperdicios. En Venezuela, donde cada dólar de materia prima cuenta, controlar las mermas no es opcional. Odoo MRP te permite configurar porcentajes de merma esperada por componente en la lista de materiales, de modo que el sistema ajusta automáticamente las cantidades requeridas.</p>
+        <p>Por ejemplo, si tu BoM dice que necesitas 1 kg de acero para producir una pieza, pero tu merma real es 5%, puedes configurar el componente para que el sistema reserve 1.05 kg. Esto evita que te quedes corto de material a mitad de producción.</p>
+        <p>Los subproductos son el otro lado de la moneda: materiales que se generan como consecuencia de la producción principal. Si produces aceite vegetal y el proceso genera torta de semilla que puedes vender, Odoo permite registrar ese subproducto con un valor que reduce el costo del producto principal. Para empresas manufactureras venezolanas que buscan maximizar el aprovechamiento de cada insumo, esta funcionalidad puede mejorar significativamente los márgenes.</p>
+
+        <h2 id="planificacion-capacidad">Planificación de producción por capacidad</h2>
+        <p>¿Tu línea de producción puede fabricar 500 unidades por día, pero tienes pedidos para 2,000 unidades esta semana? La planificación por capacidad te ayuda a organizar qué produces cuándo, respetando las limitaciones reales de tu planta. Esta funcionalidad avanzada de control de producción Venezuela requiere Odoo Enterprise con el módulo MRP Workorder.</p>
+        <p>El sistema permite definir:</p>
+        <ul>
+          <li><strong>Centros de trabajo:</strong> Máquinas o estaciones con capacidad limitada</li>
+          <li><strong>Tiempos de operación:</strong> Cuánto tarda cada paso de la producción</li>
+          <li><strong>Calendarios:</strong> Horarios de trabajo considerando turnos y días no laborables</li>
+          <li><strong>Secuenciación:</strong> Orden óptimo de producción para minimizar tiempos de preparación</li>
+        </ul>
+        <p>El planificador automático programa las órdenes de producción respetando estas restricciones, mostrándote un diagrama Gantt con el plan de producción. Para fábricas venezolanas medianas con múltiples líneas de producción, esta inversión (Odoo Enterprise cuesta aproximadamente $31.10 USD/usuario/mes) típicamente se recupera en 6-8 meses por la reducción de tiempos muertos y mejor cumplimiento de entregas.</p>
+
+        <div class="article-cta-box">
+          <h3>¿Quieres ver Odoo MRP funcionando para tu fábrica?</h3>
+          <p>Somos implementadores certificados de Odoo en Venezuela. Te mostramos cómo configurar el módulo de manufactura específicamente para tu proceso productivo, con costeo adaptado a la realidad económica venezolana.</p>
+          <a class="btn btn-cyan" href="/#contacto">Agenda tu demo gratuita</a>
+        </div>
+
+        <h2 id="community-vs-enterprise">¿Odoo Community o Enterprise para manufactura?</h2>
+        <p>Una pregunta frecuente de las empresas venezolanas que evalúan este software de producción es si necesitan la versión paga. La respuesta depende de tu complejidad operativa.</p>
+        <p><strong>Odoo Community (gratis) incluye:</strong></p>
+        <ul>
+          <li>Listas de materiales multinivel</li>
+          <li>Órdenes de producción básicas</li>
+          <li>Control de inventario con valoración AVCO o FIFO</li>
+          <li>Integración con compras y ventas</li>
+        </ul>
+        <p><strong>Odoo Enterprise (desde $31.10 USD/usuario/mes) añade:</strong></p>
+        <ul>
+          <li>Planificación por capacidad y centros de trabajo</li>
+          <li>Control de calidad integrado con puntos de inspección</li>
+          <li>Mantenimiento preventivo de maquinaria</li>
+          <li>PLM (Product Lifecycle Management) para gestión de cambios de ingeniería</li>
+          <li>Reportes avanzados y dashboards de producción</li>
+        </ul>
+        <p>Para una PyME manufacturera venezolana con una línea de producción simple, Community suele ser suficiente para arrancar. Puedes <a href="odoo-community-vs-enterprise-venezuela-2026.html">comparar en detalle Odoo Community vs Enterprise</a> para decidir qué versión necesitas.</p>
+
+        <h2 id="costo-implementacion">¿Cuánto cuesta implementar Odoo MRP en Venezuela?</h2>
+        <p>El costo del programa Odoo MRP para empresas venezolanas tiene dos componentes: la licencia (gratis en Community, $31.10 USD/usuario/mes en Enterprise) y la implementación. Un proyecto típico de Odoo manufactura en Venezuela oscila entre:</p>
+        <ul>
+          <li><strong>Fábrica pequeña (1-2 líneas, 3-5 usuarios):</strong> $800 - $1,500 USD de implementación</li>
+          <li><strong>Fábrica mediana (múltiples líneas, 10-15 usuarios):</strong> $2,500 - $5,000 USD</li>
+          <li><strong>Fábrica con procesos complejos (costeo avanzado, trazabilidad, calidad):</strong> $5,000 - $12,000 USD</li>
+        </ul>
+        <p>Estos costos incluyen levantamiento de procesos, configuración del sistema, migración de datos básica (productos, BoMs, inventario inicial) y capacitación del equipo. El pago típicamente se hace 50% al inicio y 50% al completar, y la mayoría de nuestros clientes pagan vía Zelle o transferencia PayPal.</p>
+        <p>Para un desglose completo de costos, revisa nuestra <a href="cuanto-cuesta-implementar-odoo-venezuela-2026.html">guía de costos de implementación Odoo en Venezuela</a>.</p>
+
+        <h2 id="faq">Preguntas frecuentes sobre Odoo MRP en Venezuela</h2>
+
+        <h3>¿Odoo sirve para una fábrica pequeña en Venezuela?</h3>
+        <p>Absolutamente. Odoo Community es gratuito y permite gestionar listas de materiales, órdenes de producción y control de inventario básico. Para una fábrica pequeña venezolana con 5-15 empleados, es perfectamente viable comenzar con Community y migrar a Enterprise cuando el volumen lo justifique. El costo de implementación básica oscila entre $800 y $1,500 USD dependiendo de la complejidad de tu proceso productivo.</p>
+
+        <h3>¿Cómo calcula Odoo el costo de producción con precios variables?</h3>
+        <p>Odoo ofrece tres métodos de costeo: costo estándar, costo promedio (AVCO) y FIFO. Para Venezuela, donde los precios de insumos pueden variar semanalmente, recomendamos AVCO o FIFO ya que recalculan automáticamente el costo unitario cada vez que entra mercancía a nuevo precio. Esto es crítico cuando compras materia prima en USD y los precios del mercado venezolano fluctúan constantemente.</p>
+
+        <h3>¿Odoo MRP maneja mermas y subproductos?</h3>
+        <p>Sí. En las listas de materiales puedes configurar porcentajes de merma esperada por componente, y el sistema ajustará automáticamente las cantidades requeridas al crear órdenes de producción. También puedes registrar subproductos que se generan durante la fabricación, asignándoles un valor de recuperación que reduce el costo del producto principal —fundamental para maximizar márgenes en el contexto económico venezolano.</p>
+
+        <h3>¿Se puede planificar la producción por capacidad en Odoo?</h3>
+        <p>Sí, pero esta funcionalidad avanzada requiere Odoo Enterprise con el módulo MRP Workorder. Permite definir centros de trabajo con capacidad limitada, tiempos de operación por producto y calendarios de trabajo. El planificador automático programa las órdenes respetando estas restricciones. Para fábricas venezolanas medianas, es una inversión que típicamente se recupera en 6-8 meses por la reducción de tiempos muertos.</p>
+
+        <h3>¿Odoo Manufactura requiere la versión Enterprise?</h3>
+        <p>No necesariamente. Odoo Community incluye MRP básico suficiente para muchas fábricas: listas de materiales, órdenes de producción y control de inventario con costeo automático. Enterprise añade funcionalidades avanzadas como planificación por capacidad, control de calidad integrado, mantenimiento preventivo y reportes PLM. Para una PyME manufacturera venezolana que recién comienza su transformación digital, Community suele ser el punto de partida correcto.</p>
+
+        <h2 id="conclusion">Conclusión: moderniza tu fábrica con Odoo MRP</h2>
+        <p>Las empresas manufactureras venezolanas que implementan un software de producción como Odoo MRP ganan visibilidad y control que simplemente no es posible con Excel. Cuando puedes ver en tiempo real cuánto te cuesta cada producto, qué materia prima necesitas reponer y cuál es tu capacidad real de producción, tomas mejores decisiones —y en Venezuela, donde los márgenes son ajustados y la economía cambia rápido, esa ventaja puede ser la diferencia entre sobrevivir y prosperar.</p>
+        <p>Ya sea que operes una pequeña fábrica de alimentos en Maracay o una planta metalmecánica en Valencia, Odoo MRP se adapta a tu escala y complejidad. Lo importante es comenzar con una implementación bien planificada que entienda la realidad del mercado venezolano.</p>
+
+      </div>
+    </article>
+
+    <aside class="article-sidebar">
+      <div class="sidebar-card">
+        <h4>En este artículo</h4>
+        <nav class="toc-list">
+          <a href="#que-es-odoo-mrp">¿Qué es Odoo MRP?</a>
+          <a href="#listas-materiales-bom">Listas de materiales (BoM)</a>
+          <a href="#ordenes-produccion">Órdenes de producción</a>
+          <a href="#costeo-produccion-precios-variables">Costeo con precios variables</a>
+          <a href="#mermas-subproductos">Mermas y subproductos</a>
+          <a href="#planificacion-capacidad">Planificación por capacidad</a>
+          <a href="#community-vs-enterprise">Community vs Enterprise</a>
+          <a href="#costo-implementacion">Costo de implementación</a>
+          <a href="#faq">Preguntas frecuentes</a>
+          <a href="#conclusion">Conclusión</a>
+        </nav>
+      </div>
+      <div class="sidebar-card">
+        <h4>¿Listo para implementarlo?</h4>
+        <p style="font-size:.82rem;color:var(--text-body);margin-bottom:1rem">Somos partners certificados en Venezuela. Agenda tu consultoría gratuita.</p>
+        <a class="btn btn-cyan" href="/#contacto" style="width:100%;text-align:center;display:block">Hablar con un experto</a>
+      </div>
+      <div class="sidebar-card">
+        <h4>Etiquetas</h4>
+        <div class="sidebar-tags">
+          <span class="sidebar-tag">Odoo MRP</span>
+          <span class="sidebar-tag">Manufactura Venezuela</span>
+          <span class="sidebar-tag">Software producción</span>
+          <span class="sidebar-tag">Costeo producción</span>
+          <span class="sidebar-tag">ERP industrial</span>
+          <span class="sidebar-tag">Control inventario</span>
+        </div>
+      </div>
+      <div class="sidebar-card">
+        <h4>Artículos relacionados</h4>
+        <nav class="toc-list">
+          <a href="odoo-community-vs-enterprise-venezuela-2026.html">Odoo Community vs Enterprise Venezuela</a>
+          <a href="cuanto-cuesta-implementar-

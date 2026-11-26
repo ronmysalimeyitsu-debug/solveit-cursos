@@ -33,6 +33,17 @@ services:
       timeout: 5s
       retries: 30
 
+  # Réplica de solveitvzla.com (carpeta landing/), para ver cómo encaja el
+  # módulo en el sitio. Chat y analíticas desactivados. http://localhost:8090
+  landing:
+    build: ./docker/php
+    environment:
+      APACHE_DOCUMENT_ROOT: /var/www/landing
+    volumes:
+      - ./landing:/var/www/landing:ro
+    ports:
+      - "127.0.0.1:8090:80"
+
   # Atrapa todos los correos que envía la app. Bandeja: http://localhost:8025
   mailpit:
     image: axllent/mailpit:v1.27

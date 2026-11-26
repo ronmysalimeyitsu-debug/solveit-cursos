@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Odoo Inventario en Venezuela: almacenes y lotes | SolveIT</title>
+  <meta name="description" content="Cómo funciona el módulo de Inventario de Odoo en una empresa venezolana: manejo de varios almacenes, lotes y vencimientos, conteos cíclicos y por qué el stock deja de cuadrar cuando se configura mal."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="/blog/odoo-inventario-almacenes-lotes-venezuela-2026.html"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="/blog/odoo-inventario-almacenes-lotes-venezuela-2026.html"/>
+  <meta property="og:title" content="Odoo Inventario en Venezuela: almacenes y lotes | SolveIT"/>
+  <meta property="og:description" content="Cómo funciona el módulo de Inventario de Odoo en una empresa venezolana: manejo de varios almacenes, lotes y vencimientos, conteos cíclicos y por qué el stock deja de cuadrar cuando se configura mal."/>
+  <meta property="og:image" content="/og-solveit.jpg"/>
+  <meta property="og:site_name" content="SolveIT Venezuela"/>
+  <meta property="article:published_time" content="2026-10-06"/>
+  <meta property="article:author" content="SolveIT Venezuela"/>
+  <meta property="article:section" content="ERP"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Odoo Inventario en Venezuela: control de stock, múltiples almacenes y trazabilidad por lote",
+    "description": "Cómo funciona el módulo de Inventario de Odoo en una empresa venezolana: manejo de varios almacenes, lotes y vencimientos, conteos cíclicos y por qué el stock deja de cuadrar cuando se configura mal.",
+    "author": {
+      "@type": "Organization",
+      "name": "SolveIT Venezuela",
+      "url": "https://solveitvzla.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SolveIT Venezuela",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "/favicon-96x96.png"
+      }
+    },
+    "datePublished": "2026-10-06",
+    "dateModified": "2026-10-06",
+    "url": "/blog/odoo-inventario-almacenes-lotes-venezuela-2026.html",
+    "inLanguage": "es",
+    "keywords": ["Odoo inventario Venezuela", "control de stock Odoo", "sistema de inventario empresas Venezuela", "Odoo multiples almacenes", "trazabilidad por lotes Odoo"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Odoo sirve para manejar varios almacenes en Venezuela?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, Odoo permite configurar múltiples almacenes y ubicaciones dentro de cada uno. Esto es ideal para empresas venezolanas que manejan bodegas en Caracas, Valencia o Maracaibo simultáneamente. Puedes definir reglas de reabastecimiento entre almacenes, transferencias internas y ubicaciones específicas como estantes o zonas de picking. El sistema rastrea el stock en tiempo real por cada ubicación."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo se controlan lotes y fechas de vencimiento en Odoo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El módulo de Inventario de Odoo permite activar trazabilidad por lotes o números de serie por producto. Puedes registrar la fecha de vencimiento de cada lote y configurar alertas automáticas cuando un producto está próximo a vencer. Esto es obligatorio para empresas venezolanas del sector alimentos, farmacéutico o cosméticos que deben cumplir normativas sanitarias locales."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Odoo Inventario funciona sin conexión a internet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La versión web estándar de Odoo requiere conexión a internet. Sin embargo, para empresas venezolanas con conectividad intermitente, existen soluciones: instalar Odoo en un servidor local (on-premise) dentro de tu red, usar la app móvil que permite ciertas operaciones offline, o implementar un sistema de caché local. En SolveIT Venezuela configuramos estas alternativas según la realidad de infraestructura de cada cliente."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Se puede migrar el inventario desde Profit Plus a Odoo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, la migración desde Profit Plus a Odoo es posible y la realizamos frecuentemente en Venezuela. El proceso incluye: exportar productos, categorías y stock actual de Profit Plus (generalmente en formato Excel o CSV), mapear los campos al formato de Odoo, hacer una carga masiva, y validar los saldos. El costo típico de migración de inventario oscila entre $200 y $600 USD dependiendo del volumen de SKUs y la complejidad del catálogo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué reportes de stock trae Odoo de fábrica?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Odoo incluye reportes de stock a la mano, valoración de inventario (por costo promedio, FIFO o precio estándar), historial de movimientos, productos por agotarse, lotes próximos a vencer, y análisis de rotación. Todos exportables a Excel o PDF. Para empresas venezolanas, es particularmente útil el reporte de valoración en la moneda que configures (USD o bolívares), facilitando la contabilidad y reportes al SENIAT."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png"/>
+  <link rel="icon" sizes="any" href="/favicon.ico"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+  <meta name="theme-color" content="#282E6A"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../styles.css"/>
+  <link rel="stylesheet" href="blog.css"/>
+  <script defer src="/analytics.js"></script>
+</head>
+<body>
+
+<header id="header">
+<div class="container header-inner">
+  <a class="logo-wrap" href="/" style="display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font-family:var(--font-head)">
+    <span style="background:linear-gradient(135deg,var(--cyan-deep),var(--navy));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:1.15rem;font-weight:800;letter-spacing:-.02em">SOLVE<span style="-webkit-text-fill-color:var(--cyan)">IT</span></span>
+    <span style="color:var(--cyan);font-size:.62rem;font-weight:700;letter-spacing:.18em;margin-left:.15rem;border-left:1.5px solid rgba(0,176,240,.35);padding-left:.5rem">Venezuela</span>
+  </a>
+  <nav>
+    <a href="/#problemas">Problemas</a>
+    <a href="/#metodologia">Metodología</a>
+    <a href="/#casos">Casos</a>
+    <a href="/#precios">Planes</a>
+    <a href="#faq">FAQ</a>
+    <a href="/blog/" style="color:var(--cyan);font-weight:600">Blog</a>
+    <a class="nav-cta" href="/#contacto">Habla con nosotros</a>
+  </nav>
+  <button aria-label="Menú" class="hamburger" id="ham"><span></span><span></span><span></span></button>
+</div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <button class="close-nav" id="closeNav">✕</button>
+  <a class="mlink" href="/#problemas">Problemas</a>
+  <a class="mlink" href="/#metodologia">Metodología</a>
+  <a class="mlink" href="/#casos">Casos</a>
+  <a class="mlink" href="/#precios">Planes</a>
+  <a class="mlink" href="#faq">FAQ</a>
+  <a class="mlink" href="/blog/">Blog</a>
+  <a class="btn btn-cyan mlink" href="/#contacto" style="margin-top:.5rem">Habla con nosotros</a>
+</div>
+
+<main>
+<section class="blog-hero">
+  <div class="container blog-hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <a href="/blog/">Blog</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Odoo Inventario Venezuela</span>
+    </div>
+    <span class="article-cat-tag">ERP</span>
+    <h1>Odoo Inventario en Venezuela: control de stock, múltiples almacenes y trazabilidad por lote</h1>
+    <div class="article-meta" style="margin-top:1rem">
+      <span class="article-meta-author">SolveIT Venezuela</span>
+      <span>6 de octubre, 2026</span>
+      <span>8 min lectura</span>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="article-layout">
+    <article class="article-main">
+      <div class="article-prose">
+
+        <p>Si manejas inventario en Venezuela, probablemente conoces el dolor: el Excel dice que tienes 50 unidades, el sistema dice 47, y cuando vas al almacén solo encuentras 42. El problema no es tu equipo de trabajo —es que estás usando herramientas que no fueron diseñadas para el control real de stock. Odoo Inventario resuelve esto con un enfoque profesional que finalmente tiene sentido para la realidad venezolana: multi-almacén, trazabilidad por lotes, y un costo que no requiere vender un riñón.</p>
+
+        <h2 id="por-que-odoo-inventario">Por qué Odoo Inventario es diferente para empresas venezolanas</h2>
+        <p>La mayoría de empresas en Venezuela manejan su inventario con Profit Plus, Mónica, Saint o —seamos honestos— con hojas de Excel que alguien creó en 2015 y nadie sabe exactamente cómo funcionan. El problema no es solo tecnológico: es operativo. Cuando tu vendedor en Caracas no puede ver en tiempo real qué hay disponible en el almacén de Valencia, pierdes ventas.</p>
+        <p>Odoo Inventario ofrece algo que los sistemas legacy venezolanos simplemente no tienen: <strong>visibilidad en tiempo real del stock en todas tus ubicaciones</strong>. No importa si tienes una bodega o diez, una tienda física o veinte puntos de venta —todo se sincroniza automáticamente. Y lo mejor: el módulo de Inventario viene incluido en Odoo Community (gratis) o Enterprise (desde $31.10 USD/usuario/mes).</p>
+        <p>Para empresas venezolanas que operan en dólares —que ya son la mayoría— esto representa un costo predecible y razonable. Compáralo con las licencias de Profit Plus que pueden superar los $800 USD anuales por módulo, y entiendes por qué tantas pymes están migrando.</p>
+
+        <h2 id="multiples-almacenes">Configuración de múltiples almacenes: la realidad venezolana</h2>
+        <p>Una distribuidora típica en Venezuela tiene al menos tres puntos: el almacén principal (usualmente en zona industrial de Valencia o Guarenas), un depósito secundario cerca de su mercado principal, y quizás inventario en consignación en clientes grandes. Manejar esto en Excel es un desastre esperando a ocurrir.</p>
+        <p>En Odoo, configuras cada almacén como una entidad separada con sus propias ubicaciones internas. Puedes definir:</p>
+        <ul>
+          <li><strong>Ubicaciones de stock:</strong> Estantes, pasillos, zonas de picking</li>
+          <li><strong>Ubicaciones de tránsito:</strong> Para mercancía que está siendo transferida entre almacenes</li>
+          <li><strong>Ubicaciones de merma:</strong> Donde registras productos dañados o vencidos</li>
+          <li><strong>Reglas de reabastecimiento:</strong> Cuando el almacén de Caracas baja de X unidades, automáticamente se genera una transferencia desde Valencia</li>
+        </ul>
+        <p>Lo que esto significa en la práctica: tu vendedor puede ver en su celular (vía la app de Odoo) exactamente cuántas unidades hay disponibles en cada ubicación antes de comprometerse con el cliente. Si el producto no está en Caracas pero sí en Valencia, puede ofrecer entrega en 2-3 días en lugar de perder la venta.</p>
+
+        <div class="highlight-box">
+          <p><strong>Tip SolveIT:</strong> Configura siempre una ubicación de "Inventario Virtual" para el stock que está en tránsito entre almacenes. Esto evita el clásico problema de "vendí algo que supuestamente teníamos pero estaba en camino a otro almacén".</p>
+        </div>
+
+        <h2 id="trazabilidad-lotes">Trazabilidad por lotes y fechas de vencimiento</h2>
+        <p>Si tu empresa maneja alimentos, farmacéuticos, cosméticos o cualquier producto perecedero, la trazabilidad por lotes no es opcional —es obligatoria. Las regulaciones sanitarias venezolanas y las auditorías del SENCAMER exigen poder rastrear de dónde vino cada producto y hacia dónde fue.</p>
+        <p>Odoo permite activar trazabilidad por lotes a nivel de producto individual. Cuando recibes mercancía, registras el número de lote del proveedor y la fecha de vencimiento. A partir de ahí, cada movimiento de ese lote queda registrado: entrada al almacén, transferencia entre ubicaciones, salida por venta, o baja por vencimiento.</p>
+        <p>El sistema puede configurarse para usar <strong>FEFO (First Expired, First Out)</strong> automáticamente. Esto significa que cuando generas una orden de salida, Odoo sugiere primero los lotes que vencen más pronto. Para una distribuidora de alimentos en Venezuela, esto puede significar la diferencia entre $0 en merma mensual y miles de dólares perdidos en productos vencidos.</p>
+
+        <blockquote>
+          <p>"Implementamos Odoo Inventario en una distribuidora de productos de limpieza en Barquisimeto. Tenían 8% de merma mensual por vencimientos. A los tres meses de usar FEFO automatizado, bajó a 1.2%. Eso es dinero real que se queda en el bolsillo del dueño."</p>
+          <cite>— Equipo SolveIT Venezuela</cite>
+        </blockquote>
+
+        <h2 id="conteos-ciclicos">Conteos cíclicos: por qué el stock deja de cuadrar</h2>
+        <p>Te cuento algo que vemos constantemente en empresas venezolanas: implementan un sistema de inventario, hacen un conteo inicial perfecto, y en tres meses ya nada cuadra. ¿Por qué? Porque no establecieron una política de conteos cíclicos.</p>
+        <p>Un conteo cíclico significa verificar físicamente una porción de tu inventario cada semana o cada mes, en lugar de hacer un mega-inventario una vez al año. Odoo tiene una función específica para esto que te permite:</p>
+        <ul>
+          <li>Programar conteos automáticos por ubicación o categoría de producto</li>
+          <li>Asignar la tarea a un empleado específico</li>
+          <li>Registrar las diferencias encontradas (faltantes o sobrantes)</li>
+          <li>Ajustar el inventario con trazabilidad completa del ajuste</li>
+        </ul>
+        <p>La recomendación estándar para Venezuela: los productos de alta rotación (categoría A) se cuentan semanalmente, los de rotación media (B) mensualmente, y los de baja rotación (C) trimestralmente. Odoo puede automatizar este calendario completo.</p>
+
+        <h2 id="reportes-valoracion">Reportes de stock y valoración en USD</h2>
+        <p>Aquí es donde Odoo brilla para la realidad venezolana actual: puedes configurar tu inventario para que se valore en USD directamente. Esto simplifica enormemente la contabilidad —especialmente cuando tus proveedores te facturan en dólares, le vendes a tus clientes en dólares, y el SENIAT te pide reportes en bolívares a la tasa del BCV.</p>
+        <p>Los reportes de inventario que vienen incluidos en Odoo son:</p>
+        <ul>
+          <li><strong>Stock a la mano:</strong> Qué tienes ahora mismo en cada ubicación</li>
+          <li><strong>Valoración de inventario:</strong> Cuánto vale tu stock total, calculado por costo promedio, FIFO, o precio estándar</li>
+          <li><strong>Historial de movimientos:</strong> Trazabilidad completa de cada entrada y salida</li>
+          <li><strong>Productos por agotarse:</strong> Alerta temprana para reordenar</li>
+          <li><strong>Análisis de rotación:</strong> Cuáles productos se mueven rápido y cuáles están estancados</li>
+        </ul>
+        <p>Todos estos reportes son exportables a Excel o PDF con un clic. Para el cierre mensual y la preparación de declaraciones al SENIAT, esto ahorra horas de trabajo manual.</p>
+
+        <div class="article-cta-box">
+          <h3>¿Necesitas implementar Odoo Inventario en tu empresa?</h3>
+          <p>En SolveIT Venezuela somos implementadores certificados de Odoo. Te ayudamos con la configuración, migración desde tu sistema actual (Profit Plus, Excel, etc.) y capacitación de tu equipo. Agenda una llamada sin compromiso.</p>
+          <a class="btn btn-cyan" href="/#contacto">Solicitar consultoría gratuita</a>
+        </div>
+
+        <h2 id="faq">Preguntas frecuentes sobre Odoo Inventario en Venezuela</h2>
+
+        <h3>¿Odoo sirve para manejar varios almacenes en Venezuela?</h3>
+        <p>Absolutamente. Odoo permite configurar múltiples almacenes y ubicaciones dentro de cada uno. Esto es perfecto para empresas venezolanas que manejan bodegas en diferentes ciudades —Caracas, Valencia, Maracaibo, Barquisimeto— y necesitan ver el stock consolidado en tiempo real. Puedes definir reglas de reabastecimiento automático entre almacenes y rastrear transferencias internas con trazabilidad completa.</p>
+
+        <h3>¿Cómo se controlan lotes y fechas de vencimiento en Odoo?</h3>
+        <p>Activas la trazabilidad por lotes en la configuración del producto. A partir de ahí, cada vez que recibes mercancía, registras el número de lote y la fecha de vencimiento. Odoo te permite configurar alertas automáticas cuando un lote está próximo a vencer (por ejemplo, 30 días antes) y puede sugerir automáticamente despachar primero los lotes más próximos a vencer usando el método FEFO.</p>
+
+        <h3>¿Odoo Inventario funciona sin conexión a internet?</h3>
+        <p>La versión web de Odoo requiere conexión a internet. Sin embargo, conocemos la realidad venezolana —ABA de CANTV caído, Movistar sin datos, apagones de luz que tumban el router. Las soluciones que implementamos incluyen: instalación on-premise en un servidor local dentro de tu red, uso de la app móvil que permite ciertas operaciones offline, o sistemas de caché local que sincronizan cuando vuelve la conexión. Cada empresa tiene necesidades distintas y lo configuramos según tu caso.</p>
+
+        <h3>¿Se puede migrar el inventario desde Profit Plus a Odoo?</h3>
+        <p>Sí, y lo hacemos frecuentemente. El proceso típico es: exportar tu catálogo de productos y saldos de stock desde Profit Plus (generalmente se puede sacar en Excel), mapear los campos al formato de importación de Odoo, hacer la carga masiva, y validar que los saldos cuadren. El costo de esta migración usualmente está entre <strong>$200 y $600 USD</strong> dependiendo de cuántos SKUs manejes y qué tan limpia esté tu data actual. Si tienes 500 productos con categorías bien organizadas, es rápido. Si tienes 5,000 productos con códigos duplicados y descripciones inconsistentes, toma más trabajo. Puedes revisar más sobre migración en nuestra <a href="odoo-erp-venezuela-guia-completa-2026.html">guía completa de Odoo en Venezuela</a>.</p>
+
+        <h3>¿Qué reportes de stock trae Odoo de fábrica?</h3>
+        <p>Los reportes incluidos son: stock a la mano por ubicación, valoración de inventario (con métodos de costeo promedio, FIFO o estándar), historial completo de movimientos, productos por agotarse, lotes próximos a vencer, y análisis de rotación. Todos exportables a Excel o PDF. Para empresas venezolanas, el reporte de valoración es particularmente útil porque puedes configurarlo en USD y luego convertir a bolívares para los reportes del SENIAT.</p>
+
+        <h2 id="integracion-modulos">Integración con otros módulos de Odoo</h2>
+        <p>El módulo de Inventario no vive aislado —se integra perfectamente con el resto del ecosistema Odoo. Cuando un vendedor cierra una orden en el módulo de Ventas, automáticamente se genera la salida de inventario. Cuando Compras recibe mercancía, automáticamente entra al stock. Si usas <a href="odoo-manufactura-mrp-produccion-venezuela-2026.html">Odoo Manufactura</a>, las órdenes de producción consumen materia prima y generan producto terminado sin intervención manual.</p>
+        <p>Para empresas venezolanas con tiendas físicas, el <a href="odoo-punto-de-venta-pos-comercios-venezuela-2026.html">módulo de Punto de Venta</a> también descuenta del inventario en tiempo real. Esto significa que si vendes el último producto en la tienda de Chacao, el vendedor en la tienda de Las Mercedes ve inmediatamente que ya no hay stock disponible.</p>
+        <p>La contabilidad también se actualiza automáticamente. Cada movimiento de inventario genera los asientos contables correspondientes —entrada de mercancía aumenta el activo, salida por venta registra el costo de ventas. Para el cumplimiento con <a href="odoo-facturacion-electronica-seniat-venezuela-2026.html">facturación electrónica SENIAT</a>, esto es fundamental.</p>
+
+        <h2 id="costos-implementacion">Costos reales de implementar Odoo Inventario en Venezuela</h2>
+        <p>Seamos transparentes con los números. Para una empresa venezolana típica que quiere implementar Odoo Inventario, estos son los costos aproximados:</p>
+        <ul>
+          <li><strong>Licencia Odoo Community:</strong> Gratis (módulo de inventario incluido)</li>
+          <li><strong>Licencia Odoo Enterprise:</strong> Desde $31.10 USD/usuario/mes (incluye soporte oficial y funciones avanzadas)</li>
+          <li><strong>Hosting en nube:</strong> $20-50 USD/mes para empresas pequeñas, $80-150 USD/mes para medianas</li>
+          <li><strong>Implementación y configuración:</strong> $400-1,200 USD dependiendo de complejidad</li>
+          <li><strong>Migración de datos desde sistema anterior:</strong> $200-600 USD</li>
+          <li><strong>Capacitación del equipo:</strong> $150-300 USD</li>
+        </ul>
+        <p>El total para arrancar suele estar entre <strong>$800 y $2,500 USD</strong> todo incluido, con costos mensuales recurrentes de $50-200 USD. Puedes consultar más detalles en nuestro artículo sobre <a href="cuanto-cuesta-implementar-odoo-venezuela-2026.html">cuánto cuesta implementar Odoo en Venezuela</a>.</p>
+
+        <div class="highlight-box">
+          <p><strong>Dato importante:</strong> El retorno de inversión típico que vemos en clientes venezolanos es de 4-6 meses. La reducción en merma, errores de despacho, y tiempo de personal buscando información compensa rápidamente el costo de implementación.</p>
+        </div>
+
+        <h2 id="conclusion">Conclusión: ¿Es Odoo Inventario la solución correcta para tu empresa?</h2>
+        <p>Si tu empresa venezolana maneja más de 100 SKUs, tiene al menos dos ubicaciones de almacenamiento, o trabaja con productos que requieren trazabilidad (lotes, vencimientos, números de serie), Odoo Inventario es probablemente la mejor opción disponible en relación calidad-precio.</p>
+        <p>No es la única opción —Profit Plus y SAP Business One también funcionan— pero ofrece una combinación de funcionalidad, flexibilidad y costo que tiene sentido para la realidad económica venezolana actual. Y el hecho de que se integre nativamente con módulos de ventas, compras, manufactura y contabilidad significa que no tendrás que estar parchando sistemas diferentes con integraciones frágiles.</p>
+        <p>Si estás considerando migrar tu control de inventario a Odoo, el primer paso es una evaluación de tus procesos actuales. En SolveIT Venezuela hacemos diagnósticos sin costo para determinar si Odoo es la herramienta correcta para tu caso específico —y si no lo es, te lo decimos honestamente.</p>
+
+        <div class="article-cta-box">
+          <h3>¿Listo para profesionalizar tu control de inventario?</h3>
+          <p>Agenda una videollamada con nuestro equipo. Analizamos tu situación actual, te mostramos cómo funcionaría Odoo para tu caso específico, y te damos un presupuesto detallado sin sorpresas. Sin compromiso, sin presión de venta.</p>
+          <a class="btn btn-cyan" href="/#contacto">Agendar consultoría gratuita</a>
+        </div>
+
+      </div>
+    </article>
+
+    <aside class="article-sidebar">
+      <div class="sidebar-card">
+        <h4>En este artículo</h4>
+        <nav class="toc-list">
+          <a href="#por-que-odoo-inventario">Por qué Odoo Inventario es diferente</a>
+          <a href="#multiples-almacenes">Configuración de múltiples almacenes</a>
+          <a href="#trazabilidad-lotes">Trazabilidad por lotes y vencimientos</a>
+          <a href="#conteos-ciclicos">Conteos cíclicos</a>
+          <a href="#reportes-valoracion">Reportes de stock y valoración</a>
+          <a href="#faq">Preguntas frecuentes</a>
+          <a href="#integracion-modulos">Integración con otros módulos</a>
+          <a href="#costos-implementacion">Costos de implementación</a>
+          <a href="#conclusion">Conclusión</a>
+        </nav>
+      </div>
+      <div class="sidebar-card">
+        <h4>¿Listo para implementarlo?</h4>
+        <p style="font-size:.82rem;color:var(--text-body);margin-bottom:1rem">Somos implementadores certificados de Odoo en Venezuela. Agenda tu consultoría gratuita.</p>
+        <a class="btn btn-cyan" href="/#contacto" style="width:100%;text-align:center;display:block">Hablar con un experto</a>
+      </div>
+      <div class="sidebar-card">
+        <h4>Etiquetas</h4>
+        <div class="sidebar-tags">
+          <span class="sidebar-tag">Odoo</span>
+          <span

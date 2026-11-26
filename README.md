@@ -25,7 +25,8 @@ Luego abre http://localhost:8080/salud.php. Debe responder `"ok": true`. Si `pay
 
 | Qué | Dónde | Notas |
 |---|---|---|
-| El sitio | http://localhost:8080 | Los cambios en el código se ven al recargar, sin reiniciar nada |
+| El módulo de cursos | http://localhost:8080 | Los cambios en el código se ven al recargar, sin reiniciar nada |
+| Réplica de solveitvzla.com | http://localhost:8090 | La landing actual, para ver cómo encaja el módulo. Chat y analíticas desactivados. Ver [landing/LEEME.md](landing/LEEME.md) |
 | Correos enviados | http://localhost:8025 | Mailpit: todo correo que envíe la app cae aquí, nada sale a internet |
 | Base de datos (web) | http://localhost:8081 | Adminer. Servidor `db`, usuario y clave los de tu `.env` |
 | Base de datos (programa) | `localhost:3307` | Para HeidiSQL, DBeaver, etc. |
@@ -59,6 +60,8 @@ URL de la API en sandbox: `https://api-m.sandbox.paypal.com`. La compra completa
 public/          raíz web: lo único que el navegador puede pedir
 src/             código PHP. bootstrap.php da env(), db() y e()
 database/init/   SQL que crea las tablas
+landing/         réplica de solveitvzla.com (solo local, nunca se publica)
+scripts/         actualizar-landing.sh regenera la réplica
 docker/          imagen local de PHP + Apache
 .github/         CI (gitleaks + prueba del entorno) y plantilla de PR
 ```
@@ -77,6 +80,14 @@ Si falla, el PR muestra en rojo qué paso falló.
 ---
 
 ## Publicación en Hostinger (solo Khris)
+
+**Actualizar la réplica** cuando cambie la landing (desde Git Bash):
+
+```
+scripts/actualizar-landing.sh "/e/Users/Khristhopher/Respaldo Formateo/Proyectos/SolveIT Landing"
+```
+
+Copia solo los archivos versionados, desactiva el chat y Clarity, y falla si queda alguna llamada a servicios reales. `landing/` queda fuera de `public/`, así que nunca se publica en el subdominio.
 
 **Sitio de pruebas** (por ejemplo `cursos-dev.solveitvzla.com`):
 

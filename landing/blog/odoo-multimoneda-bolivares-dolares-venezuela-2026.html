@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Odoo multimoneda: bolívares, dólares y tasa BCV | SolveIT</title>
+  <meta name="description" content="Cómo llevar la contabilidad en bolívares y dólares en Odoo: tasa BCV automática, diferencial cambiario y reportes en las dos monedas."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="/blog/odoo-multimoneda-bolivares-dolares-venezuela-2026.html"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="/blog/odoo-multimoneda-bolivares-dolares-venezuela-2026.html"/>
+  <meta property="og:title" content="Odoo multimoneda: bolívares, dólares y tasa BCV | SolveIT"/>
+  <meta property="og:description" content="Cómo llevar la contabilidad en bolívares y dólares en Odoo: tasa BCV automática, diferencial cambiario y reportes en las dos monedas."/>
+  <meta property="og:image" content="/og-solveit.jpg"/>
+  <meta property="og:site_name" content="SolveIT Venezuela"/>
+  <meta property="article:published_time" content="2026-10-27"/>
+  <meta property="article:author" content="SolveIT Venezuela"/>
+  <meta property="article:section" content="ERP"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Odoo multimoneda en Venezuela: contabilidad en bolívares y dólares con la tasa BCV",
+    "description": "Cómo llevar la contabilidad en bolívares y dólares en Odoo: tasa BCV automática, diferencial cambiario y reportes en las dos monedas.",
+    "author": {
+      "@type": "Organization",
+      "name": "SolveIT Venezuela",
+      "url": "https://solveitvzla.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SolveIT Venezuela",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "/favicon-96x96.png"
+      }
+    },
+    "datePublished": "2026-10-27",
+    "dateModified": "2026-10-27",
+    "url": "/blog/odoo-multimoneda-bolivares-dolares-venezuela-2026.html",
+    "inLanguage": "es",
+    "keywords": ["Odoo multimoneda Venezuela", "contabilidad bolívares y dólares", "tasa BCV Odoo", "diferencial cambiario Odoo", "sistema contable bimonetario Venezuela"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Odoo actualiza la tasa del BCV automáticamente?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, con el módulo de localización venezolana correctamente configurado, Odoo puede sincronizar automáticamente la tasa oficial del Banco Central de Venezuela (BCV) cada día. Se configura un cron job que consulta la página del BCV y actualiza la tasa USD/VES en el sistema. Si la conexión a internet falla (algo común en Venezuela), Odoo mantiene la última tasa válida hasta que se restaure la conexión o se ingrese manualmente."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo registra Odoo el diferencial cambiario?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Odoo genera automáticamente asientos de diferencial cambiario cuando se cobra o paga una factura a una tasa distinta a la registrada en el documento original. La ganancia o pérdida cambiaria se contabiliza en cuentas específicas que usted configura (típicamente 6610 para pérdida y 7610 para ganancia en el plan de cuentas venezolano). Al cierre de mes, también puede ejecutar la revalorización de saldos en moneda extranjera para ajustar cuentas por cobrar y pagar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Se pueden sacar los reportes en bolívares y en dólares?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Absolutamente. Odoo permite generar el balance general, estado de resultados y cualquier reporte financiero tanto en bolívares (moneda funcional) como en dólares (moneda de presentación). Esto es esencial para empresas venezolanas que reportan al SENIAT en bolívares pero analizan su gestión interna en USD. La conversión se hace usando las tasas históricas registradas en el sistema."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué moneda debe ser la principal de la contabilidad?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Según las normativas del SENIAT y las VEN-NIF, la contabilidad en Venezuela debe llevarse en bolívares como moneda funcional. Sin embargo, Odoo permite configurar el dólar como moneda secundaria de seguimiento, lo cual es indispensable dado que la mayoría de operaciones comerciales en Venezuela se pactan en USD. La recomendación es: bolívares como moneda de compañía, dólares como moneda secundaria con conversión automática."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo se manejan las facturas en divisas ante el SENIAT?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Las facturas deben mostrar el monto en bolívares para efectos fiscales, aunque el precio se haya pactado en dólares. Odoo genera facturas que cumplen con este requisito: muestra el precio en USD, la tasa BCV del día, y el equivalente en bolívares. Para el libro de ventas y compras del SENIAT, todos los montos se reportan en bolívares usando la tasa oficial vigente a la fecha de la factura."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png"/>
+  <link rel="icon" sizes="any" href="/favicon.ico"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+  <meta name="theme-color" content="#282E6A"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../styles.css"/>
+  <link rel="stylesheet" href="blog.css"/>
+  <script defer src="/analytics.js"></script>
+</head>
+<body>
+
+<header id="header">
+<div class="container header-inner">
+  <a class="logo-wrap" href="/" style="display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font-family:var(--font-head)">
+    <span style="background:linear-gradient(135deg,var(--cyan-deep),var(--navy));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:1.15rem;font-weight:800;letter-spacing:-.02em">SOLVE<span style="-webkit-text-fill-color:var(--cyan)">IT</span></span>
+    <span style="color:var(--cyan);font-size:.62rem;font-weight:700;letter-spacing:.18em;margin-left:.15rem;border-left:1.5px solid rgba(0,176,240,.35);padding-left:.5rem">Venezuela</span>
+  </a>
+  <nav>
+    <a href="/#problemas">Problemas</a>
+    <a href="/#metodologia">Metodología</a>
+    <a href="/#casos">Casos</a>
+    <a href="/#precios">Planes</a>
+    <a href="#faq">FAQ</a>
+    <a href="/blog/" style="color:var(--cyan);font-weight:600">Blog</a>
+    <a class="nav-cta" href="/#contacto">Habla con nosotros</a>
+  </nav>
+  <button aria-label="Menú" class="hamburger" id="ham"><span></span><span></span><span></span></button>
+</div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <button class="close-nav" id="closeNav">✕</button>
+  <a class="mlink" href="/#problemas">Problemas</a>
+  <a class="mlink" href="/#metodologia">Metodología</a>
+  <a class="mlink" href="/#casos">Casos</a>
+  <a class="mlink" href="/#precios">Planes</a>
+  <a class="mlink" href="#faq">FAQ</a>
+  <a class="mlink" href="/blog/">Blog</a>
+  <a class="btn btn-cyan mlink" href="/#contacto" style="margin-top:.5rem">Habla con nosotros</a>
+</div>
+
+<main>
+<section class="blog-hero">
+  <div class="container blog-hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <a href="/blog/">Blog</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Odoo multimoneda Venezuela</span>
+    </div>
+    <span class="article-cat-tag">ERP</span>
+    <h1>Odoo multimoneda en Venezuela: contabilidad en bolívares y dólares con la tasa BCV</h1>
+    <div class="article-meta" style="margin-top:1rem">
+      <span class="article-meta-author">SolveIT Venezuela</span>
+      <span>27 de octubre, 2026</span>
+      <span>8 min lectura</span>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="article-layout">
+    <article class="article-main">
+      <div class="article-prose">
+
+        <p>Si tienes un negocio en Venezuela, sabes que la contabilidad no es un asunto sencillo: cobras en dólares por Zelle o PayPal, pagas nómina en bolívares, facturas al SENIAT en Bs pero tu proveedor te cotiza en USD. Esta realidad bimonetaria exige un sistema que maneje ambas monedas con la tasa BCV actualizada, y ahí es donde Odoo multimoneda se convierte en tu mejor aliado.</p>
+
+        <h2 id="realidad-bimonetaria">La realidad bimonetaria de las empresas venezolanas</h2>
+        <p>Venezuela opera bajo un sistema de facto donde el dólar estadounidense es la moneda de referencia comercial, pero el bolívar sigue siendo la moneda de curso legal y la exigida por el SENIAT para efectos tributarios. Esto crea un escenario único que pocos ERPs manejan bien: necesitas registrar cada transacción en su moneda original, convertirla automáticamente a bolívares con la tasa oficial, y generar reportes financieros en ambas denominaciones.</p>
+        <p>La mayoría de negocios venezolanos —desde una distribuidora de repuestos en Valencia hasta una agencia de marketing digital en Caracas— pactan sus precios en dólares. Un servicio de consultoría puede costar $500, una factura de importación $15,000. Sin embargo, cuando el SENIAT solicita tu declaración de IVA, todo debe estar expresado en bolívares a la tasa BCV del día de cada operación.</p>
+        <p>Odoo, correctamente configurado con la localización venezolana, resuelve esta complejidad. Y lo hace de manera que no tengas que duplicar trabajo ni hacer conversiones manuales en Excel.</p>
+
+        <h2 id="configuracion-monedas">Cómo configurar las dos monedas en Odoo</h2>
+        <p>El primer paso es establecer el bolívar (VES) como moneda de la compañía. Esto es obligatorio para cumplir con las VEN-NIF y los requisitos del SENIAT. Luego, activas el dólar estadounidense como moneda secundaria. En <strong>Ajustes → Contabilidad → Monedas</strong>, marcas USD como activa y configuras las cuentas de diferencial cambiario.</p>
+        <p>La configuración típica para una empresa venezolana en Odoo incluye:</p>
+        <ul>
+          <li><strong>Moneda de compañía:</strong> VES (bolívares)</li>
+          <li><strong>Moneda secundaria activa:</strong> USD (dólares)</li>
+          <li><strong>Cuenta de ganancia cambiaria:</strong> 7610 o similar en tu plan de cuentas</li>
+          <li><strong>Cuenta de pérdida cambiaria:</strong> 6610 o similar</li>
+          <li><strong>Diario de diferencial:</strong> Un diario específico para asientos de tipo de cambio</li>
+        </ul>
+
+        <div class="highlight-box">
+          <p><strong>Tip de implementación:</strong> Crea un diario exclusivo para los asientos de diferencial cambiario. Esto te facilita enormemente la auditoría y la conciliación mensual, ya que todos los ajustes por tipo de cambio quedan agrupados en un solo lugar.</p>
+        </div>
+
+        <h2 id="tasa-bcv-automatica">Sincronización automática con la tasa BCV</h2>
+        <p>Una de las preguntas más frecuentes que recibimos de empresas venezolanas es: ¿Odoo actualiza la tasa del BCV automáticamente? La respuesta es sí, con el módulo correcto. El módulo de localización venezolana para Odoo incluye un conector que consulta la página del Banco Central de Venezuela y descarga la tasa oficial USD/VES diariamente.</p>
+        <p>El proceso funciona mediante un <em>cron job</em> (tarea programada) que se ejecuta cada mañana. Puedes configurarlo para que corra a las 9:00 AM, después de que el BCV publique la tasa del día. Si un día el servidor del BCV está caído —algo que, seamos honestos, ocurre en Venezuela— el sistema mantiene la última tasa válida y te notifica para que la actualices manualmente si es necesario.</p>
+        <p>También puedes ingresar tasas manualmente para fechas específicas. Esto es útil cuando procesas documentos con fecha anterior o cuando necesitas ajustar una tasa por razones de auditoría.</p>
+
+        <blockquote>
+          <p>"En Venezuela la tasa cambia todos los días. Tener que actualizarla manualmente en el sistema era un dolor de cabeza constante. Con la sincronización automática del BCV en Odoo, nuestro equipo contable recuperó fácilmente 30 minutos diarios."</p>
+          <cite>— Equipo SolveIT Venezuela</cite>
+        </blockquote>
+
+        <h2 id="diferencial-cambiario">Cómo Odoo registra el diferencial cambiario</h2>
+        <p>El diferencial cambiario es inevitable en Venezuela. Emites una factura hoy a Bs 36.50 por dólar, pero el cliente te paga en 15 días cuando la tasa está en Bs 37.20. Esa diferencia —ganancia o pérdida— debe contabilizarse correctamente.</p>
+        <p>Odoo maneja esto automáticamente. Cuando registras el cobro de una factura en moneda extranjera, el sistema compara la tasa de la factura original con la tasa del día del pago. Si hay diferencia, genera un asiento automático de ajuste contra las cuentas de diferencial que configuraste.</p>
+        <p>Ejemplo práctico: vendiste un servicio de $1,000 cuando la tasa era Bs 36.50. Tu factura quedó registrada en Bs 36,500. El cliente paga 20 días después cuando la tasa es Bs 38.00. Odoo registra el cobro de Bs 38,000 y automáticamente genera un asiento por Bs 1,500 de ganancia cambiaria.</p>
+        <p>Además, al cierre de cada mes puedes ejecutar el <strong>wizard de revalorización</strong> para ajustar los saldos pendientes de cuentas por cobrar y pagar a la tasa de cierre. Esto es fundamental para que tu balance general refleje valores actualizados.</p>
+
+        <h2 id="reportes-dos-monedas">Reportes financieros en bolívares y dólares</h2>
+        <p>Una de las capacidades más valiosas de Odoo multimoneda para empresas venezolanas es la generación de reportes en ambas monedas. El balance general, estado de resultados, libro mayor y auxiliares pueden emitirse tanto en VES como en USD.</p>
+        <p>Para el SENIAT, generas los libros de compras y ventas en bolívares, como exige la normativa. Pero para tu análisis gerencial —y especialmente si reportas a inversionistas extranjeros o casa matriz— puedes producir los mismos reportes en dólares.</p>
+        <p>La conversión a USD utiliza las tasas históricas registradas en cada transacción. Esto significa que tus reportes en dólares reflejan el valor real al momento de cada operación, no una conversión arbitraria al tipo de cambio actual.</p>
+
+        <div class="highlight-box">
+          <p><strong>Para el SENIAT:</strong> Recuerda que las facturas deben mostrar el monto equivalente en bolívares, aunque el precio esté pactado en dólares. Odoo genera facturas que cumplen este requisito, mostrando ambos montos y la tasa BCV aplicada.</p>
+        </div>
+
+        <h2 id="facturacion-seniat">Facturas en divisas y cumplimiento SENIAT</h2>
+        <p>Facturar en dólares pero cumplir con el SENIAT requiere un formato específico. La factura debe indicar claramente el precio en USD, la tasa BCV del día de emisión, y el equivalente en bolívares. El IVA (16%) se calcula sobre el monto en bolívares.</p>
+        <p>Odoo, con la plantilla de factura venezolana correctamente configurada, genera documentos que cumplen todos estos requisitos. El cliente ve su precio en dólares (que es lo que le importa), y el fisco tiene el monto en bolívares (que es lo que exige).</p>
+        <p>Para profundizar en cómo manejar las retenciones de IVA, ISLR e IGTF junto con la multimoneda, te recomiendo revisar nuestra <a href="odoo-retenciones-iva-islr-igtf-venezuela-2026.html">guía de retenciones en Odoo para Venezuela</a>.</p>
+
+        <div class="article-cta-box">
+          <h3>¿Necesitas implementar Odoo multimoneda en tu empresa?</h3>
+          <p>Somos implementadores certificados de Odoo en Venezuela. Configuramos la contabilidad bimonetaria con tasa BCV automática, diferencial cambiario y reportes para el SENIAT.</p>
+          <a class="btn btn-cyan" href="/#contacto">Solicitar consultoría gratuita</a>
+        </div>
+
+        <h2 id="costos-implementacion">¿Cuánto cuesta implementar Odoo multimoneda en Venezuela?</h2>
+        <p>La implementación de un módulo contable bimonetario en Odoo Enterprise para una empresa mediana en Venezuela tiene un costo aproximado de $1,500 a $3,500 USD, dependiendo de la complejidad. Esto incluye la configuración inicial, migración de datos históricos, capacitación del equipo contable y soporte post-implementación.</p>
+        <p>Si optas por Odoo Community (la versión gratuita), el costo se reduce a la consultoría e implementación —típicamente entre $800 y $1,800 USD— más los módulos de localización venezolana que pueden costar entre $200 y $500 adicionales dependiendo del proveedor.</p>
+        <p>Puedes consultar los detalles completos en nuestra guía de <a href="cuanto-cuesta-implementar-odoo-venezuela-2026.html">costos de implementación Odoo en Venezuela</a>.</p>
+
+        <h2 id="faq">Preguntas frecuentes sobre Odoo multimoneda en Venezuela</h2>
+
+        <h3>¿Odoo actualiza la tasa del BCV automáticamente?</h3>
+        <p>Sí. Con el módulo de localización venezolana, Odoo sincroniza la tasa oficial del Banco Central de Venezuela cada día mediante una tarea programada. Si la conexión falla, el sistema conserva la última tasa válida y te alerta para actualización manual. La sincronización típicamente se programa para las 9:00 AM, después de la publicación oficial del BCV.</p>
+
+        <h3>¿Cómo registra Odoo el diferencial cambiario?</h3>
+        <p>Odoo genera asientos automáticos de diferencial cambiario cuando la tasa al momento del cobro o pago difiere de la tasa en la factura original. La ganancia o pérdida se contabiliza en cuentas específicas que tú configuras (usualmente 7610 para ganancia y 6610 para pérdida en el plan de cuentas venezolano). Al cierre mensual, también puedes ejecutar la revalorización de saldos pendientes.</p>
+
+        <h3>¿Se pueden sacar los reportes en bolívares y en dólares?</h3>
+        <p>Absolutamente. Odoo permite generar balance general, estado de resultados, libro mayor y cualquier reporte financiero tanto en VES como en USD. Para el SENIAT reportas en bolívares; para tu gestión interna y reportes a inversionistas, usas dólares. La conversión emplea las tasas históricas de cada transacción, no una tasa arbitraria de cierre.</p>
+
+        <h3>¿Qué moneda debe ser la principal de la contabilidad?</h3>
+        <p>Según las VEN-NIF y requisitos del SENIAT, la moneda funcional (de compañía) debe ser el bolívar. El dólar se configura como moneda secundaria activa. Todas las transacciones se registran en ambas monedas simultáneamente, pero los libros legales (compras, ventas, declaraciones) se emiten en bolívares.</p>
+
+        <h3>¿Cómo se manejan las facturas en divisas ante el SENIAT?</h3>
+        <p>Las facturas deben mostrar el monto en bolívares para efectos fiscales, aunque el precio comercial esté en dólares. La factura generada por Odoo muestra: precio en USD, tasa BCV del día, equivalente en VES, y el IVA calculado sobre el monto en bolívares. Esto cumple con los requisitos del SENIAT y satisface las expectativas de tu cliente que opera en dólares.</p>
+
+        <h2 id="conclusion">Conclusión: contabilidad bimonetaria sin complicaciones</h2>
+        <p>Llevar la contabilidad en bolívares y dólares no tiene que ser una pesadilla. Odoo multimoneda, correctamente implementado para el contexto venezolano, te permite operar en la realidad comercial del país —donde el dólar manda— mientras cumples con todas las exigencias fiscales del SENIAT en bolívares.</p>
+        <p>Si quieres conocer todas las capacidades de Odoo para tu empresa, consulta nuestra <a href="odoo-erp-venezuela-guia-completa-2026.html">guía completa de Odoo ERP en Venezuela</a>. Y si además de contabilidad necesitas punto de venta bimonetario, revisa cómo funciona el <a href="odoo-punto-de-venta-pos-comercios-venezuela-2026.html">POS de Odoo para comercios venezolanos</a>.</p>
+
+      </div>
+    </article>
+
+    <aside class="article-sidebar">
+      <div class="sidebar-card">
+        <h4>En este artículo</h4>
+        <nav class="toc-list">
+          <a href="#realidad-bimonetaria">La realidad bimonetaria venezolana</a>
+          <a href="#configuracion-monedas">Configurar las dos monedas</a>
+          <a href="#tasa-bcv-automatica">Sincronización con tasa BCV</a>
+          <a href="#diferencial-cambiario">Diferencial cambiario</a>
+          <a href="#reportes-dos-monedas">Reportes en VES y USD</a>
+          <a href="#facturacion-seniat">Facturas y cumplimiento SENIAT</a>
+          <a href="#costos-implementacion">Costos de implementación</a>
+          <a href="#faq">Preguntas frecuentes</a>
+          <a href="#conclusion">Conclusión</a>
+        </nav>
+      </div>
+      <div class="sidebar-card">
+        <h4>¿Listo para implementarlo?</h4>
+        <p style="font-size:.82rem;color:var(--text-body);margin-bottom:1rem">Somos partners certificados en Venezuela. Agenda tu consultoría gratuita.</p>
+        <a class="btn btn-cyan" href="/#contacto" style="width:100%;text-align:center;display:block">Hablar con un experto</a>
+      </div>
+      <div class="sidebar-card">
+        <h4>Etiquetas</h4>
+        <div class="sidebar-tags">
+          <span class="sidebar-tag">Odoo</span>
+          <span class="sidebar-tag">Multimoneda</span>
+          <span class="sidebar-tag">Tasa BCV</span>
+          <span class="sidebar-tag">Contabilidad Venezuela</span>
+          <span class="sidebar-tag">Diferencial cambiario</span>
+          <span class="sidebar-tag">SENIAT</span>
+        </div>
+      </div>
+      <div class="sidebar-card">
+        <h4>Artículos relacionados</h4>
+        <nav class="toc-list">
+          <a href="odoo-erp-venezuela-guia-completa-2026.html">Guía completa de Odoo ERP en Venezuela</a>
+          <a href="odoo-retenciones-iva-islr-igtf-venezuela-2026.html">Retenciones IVA, ISLR e IGTF en Odoo</a>
+          <a href="cuanto-cuesta-implementar-odoo-venezuela-2026.html">¿Cuánto cuesta implementar Odoo?</a>
+        </nav>
+      </div>
+    </aside>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-col">
+      <a class="logo-wrap" href="/" style="display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font-family:var(--font-head)">
+        <span style="background:linear-gradient(135deg,var(--cyan-deep),var(--navy));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:1.15rem;font-weight:800;letter-spacing:-.02em">SOLVE<span style="-webkit-text-fill-color:var(--cyan)">IT</span></span>
+        <span style="color:var(--cyan);font-size:.62rem;font-weight:700;letter-spacing:.18em;margin-left:.15rem;border-left:1.5px solid rgba(0,176,240,.35);padding-left:.5rem">Venezuela</span>
+      </a>
+      <p class="footer-tagline" style="margin-top:.5rem">Automatización, CRM e integración de sistemas para empresas venezolanas.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Soluciones</h4>
+      <a href="/#problemas">CRM &amp; ventas</a>
+      <a href="/#problemas">Automatización</a>
+      <a href="/#problemas">WhatsApp API</a>
+      <a href="/#problemas">ERP Odoo</a>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <a href="/#casos">Casos de éxito</a>
+      <a href="/#precios">Precios</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#contacto">Contacto</a>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="/privacidad.html">Privacidad</a>
+      <a href="/terminos.html">Términos</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2

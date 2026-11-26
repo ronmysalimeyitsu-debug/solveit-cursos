@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Odoo Punto de Venta para comercios en Venezuela: bolívares, divisas y tasa del día en una sola caja | SolveIT Venezuela</title>
+  <meta name="description" content="Cómo montar el POS de Odoo en una tienda, farmacia o restaurante venezolano: cobro en bolívares y divisas, tasa del día, impresión fiscal, control de turnos y conexión directa con el inventario."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="/blog/odoo-punto-de-venta-pos-comercios-venezuela-2026.html"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="/blog/odoo-punto-de-venta-pos-comercios-venezuela-2026.html"/>
+  <meta property="og:title" content="Odoo Punto de Venta para comercios en Venezuela: bolívares, divisas y tasa del día en una sola caja"/>
+  <meta property="og:description" content="Cómo montar el POS de Odoo en una tienda, farmacia o restaurante venezolano: cobro en bolívares y divisas, tasa del día, impresión fiscal, control de turnos y conexión directa con el inventario."/>
+  <meta property="og:image" content="/og-solveit.jpg"/>
+  <meta property="og:site_name" content="SolveIT Venezuela"/>
+  <meta property="article:published_time" content="2026-09-18"/>
+  <meta property="article:author" content="SolveIT Venezuela"/>
+  <meta property="article:section" content="ERP"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Odoo Punto de Venta para comercios en Venezuela: bolívares, divisas y tasa del día en una sola caja",
+    "description": "Cómo montar el POS de Odoo en una tienda, farmacia o restaurante venezolano: cobro en bolívares y divisas, tasa del día, impresión fiscal, control de turnos y conexión directa con el inventario.",
+    "author": {
+      "@type": "Organization",
+      "name": "SolveIT Venezuela",
+      "url": "https://solveitvzla.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SolveIT Venezuela",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "/og-solveit.jpg"
+      }
+    },
+    "datePublished": "2026-09-18",
+    "dateModified": "2026-09-18",
+    "url": "/blog/odoo-punto-de-venta-pos-comercios-venezuela-2026.html",
+    "inLanguage": "es",
+    "keywords": ["Odoo punto de venta Venezuela", "POS para tiendas Venezuela", "sistema de facturación comercios Venezuela", "software para restaurantes Venezuela", "punto de venta bolívares divisas"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿El POS de Odoo cobra en bolívares y en dólares a la vez?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Odoo POS permite configurar múltiples listas de precios y métodos de pago simultáneos. En Venezuela configuramos el sistema para que el cajero seleccione si el cliente paga en bolívares, USD efectivo, Zelle o punto de venta bancario. El ticket refleja el monto en ambas monedas según la tasa del día que configures (BCV o paralelo)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Odoo POS se conecta con impresoras fiscales en Venezuela?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Odoo no tiene integración nativa con impresoras fiscales homologadas por el SENIAT como Bixolon o The Factory HKA. Sin embargo, en SolveIT Venezuela desarrollamos un módulo puente que envía los datos de la venta a la impresora fiscal certificada, generando el comprobante legal y sincronizando el reporte Z con el sistema contable de Odoo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Funciona el punto de venta de Odoo sin internet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, Odoo POS trabaja en modo offline. La sesión guarda las ventas localmente en el navegador y cuando se recupera la conexión, sincroniza automáticamente con el servidor. Esto es crítico en Venezuela donde los apagones y caídas de internet de CANTV o ABA son frecuentes. Recomendamos usar una tablet o laptop con batería como respaldo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Sirve Odoo POS para restaurantes con mesas y comandas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Absolutamente. El módulo Odoo POS Restaurant incluye gestión de planos de mesas, envío de comandas a cocina vía impresora térmica, división de cuentas entre comensales, propinas y control de meseros por turno. Es ideal para restaurantes, cafeterías y locales de comida rápida en Venezuela que necesitan velocidad y control."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿El POS descuenta del inventario automáticamente?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Cada venta cerrada en Odoo POS genera un movimiento de inventario en tiempo real. Si vendes 3 unidades de un producto, el stock disponible baja inmediatamente en el módulo de Inventario. Esto evita sobreventa y te permite configurar alertas de reposición cuando el stock baja de cierto nivel."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png"/>
+  <link rel="icon" sizes="any" href="/favicon.ico"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+  <meta name="theme-color" content="#282E6A"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../styles.css"/>
+  <link rel="stylesheet" href="blog.css"/>
+  <script defer src="/analytics.js"></script>
+</head>
+<body>
+
+<header id="header">
+<div class="container header-inner">
+  <a class="logo-wrap" href="/" style="display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font-family:var(--font-head)">
+    <span style="background:linear-gradient(135deg,var(--cyan-deep),var(--navy));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:1.15rem;font-weight:800;letter-spacing:-.02em">SOLVE<span style="-webkit-text-fill-color:var(--cyan)">IT</span></span>
+    <span style="color:var(--cyan);font-size:.62rem;font-weight:700;letter-spacing:.18em;margin-left:.15rem;border-left:1.5px solid rgba(0,176,240,.35);padding-left:.5rem">Venezuela</span>
+  </a>
+  <nav>
+    <a href="/#problemas">Problemas</a>
+    <a href="/#metodologia">Metodología</a>
+    <a href="/#casos">Casos</a>
+    <a href="/#precios">Planes</a>
+    <a href="#faq">FAQ</a>
+    <a href="/blog/" style="color:var(--cyan);font-weight:600">Blog</a>
+    <a class="nav-cta" href="/#contacto">Habla con nosotros</a>
+  </nav>
+  <button aria-label="Menú" class="hamburger" id="ham"><span></span><span></span><span></span></button>
+</div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <button class="close-nav" id="closeNav">✕</button>
+  <a class="mlink" href="/#problemas">Problemas</a>
+  <a class="mlink" href="/#metodologia">Metodología</a>
+  <a class="mlink" href="/#casos">Casos</a>
+  <a class="mlink" href="/#precios">Planes</a>
+  <a class="mlink" href="#faq">FAQ</a>
+  <a class="mlink" href="/blog/">Blog</a>
+  <a class="btn btn-cyan mlink" href="/#contacto" style="margin-top:.5rem">Habla con nosotros</a>
+</div>
+
+<main>
+<section class="blog-hero">
+  <div class="container blog-hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <a href="/blog/">Blog</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Odoo POS para comercios Venezuela</span>
+    </div>
+    <span class="article-cat-tag">ERP</span>
+    <h1>Odoo Punto de Venta para comercios en Venezuela: bolívares, divisas y tasa del día en una sola caja</h1>
+    <div class="article-meta" style="margin-top:1rem">
+      <span class="article-meta-author">SolveIT Venezuela</span>
+      <span>18 de septiembre, 2026</span>
+      <span>8 min lectura</span>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="article-layout">
+    <article class="article-main">
+      <div class="article-prose">
+
+        <p>Si tienes una tienda, farmacia, bodegón o restaurante en Venezuela, sabes que tu caja tiene que hacer malabares: cobrar en bolívares, aceptar dólares en efectivo, procesar pagos por Zelle, punto de venta bancario y hasta pago móvil —todo mientras actualizas la tasa del día cada mañana—. El módulo <strong>Odoo Punto de Venta</strong> (POS) resuelve exactamente ese caos, y en este artículo te explico cómo implementarlo para comercios venezolanos con todas las particularidades locales.</p>
+
+        <h2 id="que-es-odoo-pos">¿Qué es el módulo POS de Odoo y por qué sirve en Venezuela?</h2>
+        <p>Odoo POS es el sistema de punto de venta integrado dentro del ERP Odoo. A diferencia de soluciones como Profit Plus POS o sistemas de caja separados, todo lo que vendes en el mostrador se refleja instantáneamente en inventario, contabilidad y reportes gerenciales. Para negocios venezolanos esto significa:</p>
+        <ul>
+          <li><strong>Manejo de múltiples monedas:</strong> Configuras bolívares como moneda base y dólares como moneda secundaria, con tasa de cambio actualizable diariamente (BCV o paralelo según tu criterio).</li>
+          <li><strong>Métodos de pago locales:</strong> Efectivo USD, efectivo Bs, punto de venta Banesco/Mercantil/Provincial, Zelle, pago móvil, Binance Pay —cada uno como método de pago separado para conciliación limpia.</li>
+          <li><strong>Funciona offline:</strong> Cuando CANTV se cae (y sabemos que pasa), el POS sigue operando y sincroniza después.</li>
+        </ul>
+        <p>La licencia de <strong>Odoo Enterprise</strong> para un comercio pequeño en Venezuela arranca desde <strong>$31.10 USD/mes</strong> con un usuario y los módulos de POS + Inventario. Si necesitas la versión gratuita, <a href="odoo-community-vs-enterprise-venezuela-2026.html">Odoo Community</a> incluye POS pero sin soporte oficial ni algunas funciones avanzadas.</p>
+
+        <h2 id="configurar-multimoneda">Cómo configurar bolívares, dólares y tasa del día</h2>
+        <p>La configuración multimoneda en Odoo POS para Venezuela requiere estos pasos:</p>
+        <ol>
+          <li><strong>Activar multimoneda</strong> en Ajustes > Contabilidad > Monedas. Habilita USD y VES.</li>
+          <li><strong>Crear una lista de precios en USD</strong> y otra en bolívares. El sistema convierte automáticamente según la tasa configurada.</li>
+          <li><strong>Actualizar la tasa del día:</strong> Puedes hacerlo manualmente cada mañana o configurar un cron job que extraiga la tasa del BCV automáticamente (nosotros en SolveIT Venezuela tenemos un script listo para esto).</li>
+          <li><strong>Configurar métodos de pago:</strong> Creas "Efectivo USD", "Efectivo Bs", "Zelle", "Punto de Venta Bancario", etc. Cada uno apunta a una cuenta contable distinta para conciliación.</li>
+        </ol>
+        <div class="highlight-box">
+          <p><strong>Tip SolveIT:</strong> No mezcles los cobros en Zelle con efectivo USD en el mismo método de pago. Aunque ambos son dólares, el Zelle va a tu cuenta en el exterior y el efectivo queda físicamente en caja. Separarlos te ahorra horas de cuadre al final del día.</p>
+        </div>
+
+        <h2 id="hardware-necesario">Hardware necesario: ¿qué equipo comprar en Venezuela?</h2>
+        <p>Odoo POS funciona en navegador, así que no necesitas hardware propietario costoso. Para un comercio venezolano típico recomendamos:</p>
+        <ul>
+          <li><strong>Tablet Android o iPad:</strong> Desde $150 USD consigues una tablet decente en tiendas como Full Computer o MercadoLibre Venezuela. El POS corre fluido en cualquier dispositivo con Chrome actualizado.</li>
+          <li><strong>Impresora de tickets térmica:</strong> Una Epson TM-T20 o equivalente china cuesta entre $80-150 USD. Se conecta por USB o red al dispositivo donde corre Odoo.</li>
+          <li><strong>Lector de código de barras:</strong> Opcional pero recomendado si manejas muchos SKUs. Un lector USB básico cuesta $25-40 USD.</li>
+          <li><strong>Gaveta de dinero:</strong> Se conecta a la impresora térmica y abre automáticamente al cerrar cada venta. Desde $60 USD.</li>
+        </ul>
+        <p>Para la infraestructura de red, considera un módem 4G como respaldo cuando CANTV falle. Un plan Movistar o Digitel de datos empresarial te da continuidad por unos $30-50 USD mensuales.</p>
+
+        <h2 id="impresora-fiscal-seniat">Integración con impresoras fiscales homologadas SENIAT</h2>
+        <p>Este es el punto donde muchos comerciantes venezolanos se atoran. El <strong>SENIAT exige</strong> que ciertos contribuyentes especiales emitan facturas fiscales con impresoras homologadas (The Factory HKA, Bixolon, etc.). Odoo no tiene integración nativa con estas impresoras, pero nosotros desarrollamos un <strong>módulo puente</strong> que resuelve esto.</p>
+        <blockquote>
+          <p>"Hemos implementado el puente fiscal Odoo-SENIAT en más de 15 comercios en Caracas, Valencia y Maracaibo. El sistema envía los datos de la venta a la impresora fiscal, genera el comprobante legal y sincroniza el reporte Z con la contabilidad de Odoo automáticamente."</p>
+          <cite>— Equipo SolveIT Venezuela</cite>
+        </blockquote>
+        <p>Si tu negocio no requiere impresora fiscal (por ejemplo, no eres contribuyente especial), puedes emitir tickets normales desde la impresora térmica y generar las facturas formales desde el módulo de Facturación cuando el cliente lo solicite. Para más detalles sobre cumplimiento fiscal, revisa nuestro artículo sobre <a href="odoo-facturacion-electronica-seniat-venezuela-2026.html">Odoo y facturación electrónica SENIAT</a>.</p>
+
+        <h2 id="restaurantes-comandas">Odoo POS para restaurantes: mesas, comandas y división de cuentas</h2>
+        <p>Si tu negocio es un restaurante, cafetería o local de comida, el módulo <strong>Odoo POS Restaurant</strong> (incluido en la licencia Enterprise) agrega funcionalidades específicas:</p>
+        <ul>
+          <li><strong>Plano de mesas:</strong> Diseñas visualmente la distribución del local y asignas cada orden a una mesa específica.</li>
+          <li><strong>Comandas a cocina:</strong> Al agregar platos, el sistema envía automáticamente la comanda a una impresora térmica en cocina. El cocinero recibe solo lo que debe preparar, sin ir al mostrador.</li>
+          <li><strong>División de cuentas:</strong> Un grupo de 6 personas quiere pagar por separado. El mesero divide la cuenta en segundos desde la tablet.</li>
+          <li><strong>Propinas:</strong> Configurable como porcentaje sugerido o monto libre.</li>
+          <li><strong>Control de meseros:</strong> Cada empleado tiene su PIN. Sabes exactamente quién vendió qué y puedes calcular comisiones.</li>
+        </ul>
+        <p>El costo de Odoo Enterprise para un restaurante pequeño en Venezuela (2-3 usuarios, módulos POS + Inventario + Contabilidad) ronda los <strong>$90-120 USD mensuales</strong> más la implementación inicial. Consulta nuestra <a href="cuanto-cuesta-implementar-odoo-venezuela-2026.html">guía de precios de implementación Odoo en Venezuela</a> para un desglose completo.</p>
+
+        <h2 id="inventario-automatico">Conexión con inventario: stock en tiempo real</h2>
+        <p>Una de las ventajas más potentes de Odoo POS frente a sistemas de caja aislados es la <strong>integración nativa con inventario</strong>. Cada venta que cierras descuenta automáticamente las unidades vendidas del stock disponible. Esto significa:</p>
+        <ul>
+          <li><strong>Cero sobreventa:</strong> Si solo quedan 5 unidades de un producto, el sistema puede alertar o bloquear la venta de la sexta unidad.</li>
+          <li><strong>Alertas de reposición:</strong> Configuras que cuando un producto baje de 10 unidades, Odoo genere automáticamente una orden de compra sugerida al proveedor.</li>
+          <li><strong>Trazabilidad por lotes:</strong> Si vendes alimentos con fecha de vencimiento o productos con números de serie, Odoo rastrea qué lote se vendió a cada cliente.</li>
+        </ul>
+        <p>Para un comercio venezolano que maneja productos importados con tiempos de reposición largos (3-6 semanas por envío), esta visibilidad evita quedarse sin mercancía en pico de demanda. Lee más sobre cómo Odoo maneja esto en la <a href="odoo-erp-venezuela-guia-completa-2026.html">guía completa de Odoo ERP para Venezuela</a>.</p>
+
+        <div class="article-cta-box">
+          <h3>¿Quieres ver Odoo POS funcionando con bolívares y dólares?</h3>
+          <p>Te mostramos una demo en vivo configurada para el mercado venezolano: tasa del día, métodos de pago locales y conexión con inventario. Sin compromiso.</p>
+          <a class="btn btn-cyan" href="/#contacto">Agendar demo gratuita</a>
+        </div>
+
+        <h2 id="faq">Preguntas frecuentes sobre Odoo POS en Venezuela</h2>
+
+        <h3>¿El POS de Odoo cobra en bolívares y en dólares a la vez?</h3>
+        <p>Sí. Configuras múltiples listas de precios (una en Bs, otra en USD) y múltiples métodos de pago. El cajero selecciona en qué moneda paga el cliente y el ticket muestra el monto equivalente en ambas divisas según la tasa del día. Esto es esencial para cualquier comercio venezolano que maneja la dualidad cambiaria diaria.</p>
+
+        <h3>¿Odoo POS se conecta con impresoras fiscales en Venezuela?</h3>
+        <p>No tiene integración nativa, pero en SolveIT Venezuela desarrollamos un módulo puente que conecta Odoo con impresoras fiscales homologadas por el SENIAT (The Factory HKA, Bixolon). El sistema genera el comprobante fiscal legal y sincroniza los reportes Z con la contabilidad automáticamente.</p>
+
+        <h3>¿Funciona el punto de venta de Odoo sin internet?</h3>
+        <p>Sí. Odoo POS opera en modo offline guardando las ventas localmente en el navegador. Cuando la conexión regresa, sincroniza todo con el servidor. Dada la realidad de CANTV y los apagones frecuentes en Venezuela, esto es crítico. Recomendamos usar el POS en una laptop o tablet con batería como respaldo adicional.</p>
+
+        <h3>¿Sirve Odoo POS para restaurantes con mesas y comandas?</h3>
+        <p>Absolutamente. El módulo Odoo POS Restaurant incluye gestión de planos de mesas, envío de comandas a impresora en cocina, división de cuentas entre comensales, propinas configurables y control de turnos por mesero. Es ideal para restaurantes y cafeterías en Venezuela que necesitan agilidad en horas pico.</p>
+
+        <h3>¿El POS descuenta del inventario automáticamente?</h3>
+        <p>Sí. Cada venta cerrada genera un movimiento de inventario en tiempo real. Si vendes 3 unidades, el stock baja instantáneamente. Puedes configurar alertas cuando el inventario baje de cierto nivel y generar órdenes de compra automáticas para reposición.</p>
+
+        <h2 id="conclusion">Conclusión: Odoo POS es la mejor opción para comercios venezolanos</h2>
+        <p>El <strong>punto de venta de Odoo</strong> resuelve los problemas específicos del comercio venezolano: múltiples monedas, métodos de pago locales, operación offline y conexión directa con inventario y contabilidad. Ya sea que tengas una tienda de ropa en Chacao, una farmacia en Maracaibo o un restaurante en Valencia, Odoo POS te da el control que necesitas sin depender de sistemas desconectados que te hacen perder horas cuadrando caja.</p>
+        <p>En SolveIT Venezuela somos implementadores certificados de Odoo con experiencia específica en el mercado local. Te ayudamos a configurar el POS con tu realidad: tasa BCV o paralelo, integración fiscal SENIAT, y métodos de pago como Zelle y pago móvil que ningún proveedor extranjero entiende.</p>
+
+      </div>
+    </article>
+
+    <aside class="article-sidebar">
+      <div class="sidebar-card">
+        <h4>En este artículo</h4>
+        <nav class="toc-list">
+          <a href="#que-es-odoo-pos">¿Qué es Odoo POS?</a>
+          <a href="#configurar-multimoneda">Configurar bolívares y dólares</a>
+          <a href="#hardware-necesario">Hardware necesario</a>
+          <a href="#impresora-fiscal-seniat">Impresora fiscal SENIAT</a>
+          <a href="#restaurantes-comandas">POS para restaurantes</a>
+          <a href="#inventario-automatico">Conexión con inventario</a>
+          <a href="#faq">Preguntas frecuentes</a>
+          <a href="#conclusion">Conclusión</a>
+        </nav>
+      </div>
+      <div class="sidebar-card">
+        <h4>¿Listo para implementarlo?</h4>
+        <p style="font-size:.82rem;color:var(--text-body);margin-bottom:1rem">Somos partners certificados en Venezuela. Agenda tu consultoría gratuita.</p>
+        <a class="btn btn-cyan" href="/#contacto" style="width:100%;text-align:center;display:block">Hablar con un experto</a>
+      </div>
+      <div class="sidebar-card">
+        <h4>Etiquetas</h4>
+        <div class="sidebar-tags">
+          <span class="sidebar-tag">Odoo POS</span>
+          <span class="sidebar-tag">Punto de venta Venezuela</span>
+          <span class="sidebar-tag">Software para tiendas</span>
+          <span class="sidebar-tag">Restaurantes Venezuela</span>
+          <span class="sidebar-tag">Facturación SENIAT</span>
+          <span class="sidebar-tag">ERP Venezuela</span>
+        </div>
+      </div>
+      <div class="sidebar-card">
+        <h4>Artículos relacionados</h4>
+        <nav class="toc-list">
+          <a href="odoo-erp-venezuela-guia-completa-2026.html">Guía completa de Odoo ERP Venezuela 2026</a>
+          <a href="cuanto-cuesta-implementar-odoo-venezuela-2026.html">¿Cuánto cuesta implementar Odoo en Venezuela?</a>
+          <a href="odoo-facturacion-electronica-seniat-venezuela-2026.html">Odoo y facturación electrónica SENIAT</a>
+        </nav>
+      </div>
+    </aside>
+  </div>
+</div>
+</main>
+
+<footer style="background:var(--navy);color:#fff;padding:3.5rem 0 1.5rem">
+  <div class="container" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2rem;font-size:.92rem">
+    <div>
+      <a class="logo-wrap" href="/" style="display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font-family:var(--font-head);margin-bottom:1rem">
+        <span style="background:linear-gradient(135deg,var(--cyan-deep),var(--navy));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:1.15rem;font-weight:800;letter-spacing:-.02em">SOLVE<span style="-webkit-text-fill-color:var(--cyan)">IT</span></span>
+        <span style="color:var(--cyan);font-size:.62rem;font-weight:700;letter-spacing:.18em;margin-left:.15rem;border-left:1.5px solid rgba(0,176,240,.35);padding-left:.5rem">Venezuela</span>
+      </a>
+      <p style="color:rgba(255,255,255,.7);line-height:1.6;font-size:.85rem">Consultora de tecnología especializada en CRM, automatización, ERP e inteligencia artificial para empresas venezolanas.</p>
+    </div>
+    <div>
+      <h4 style="color:var(--cyan);font-size:.95rem;margin-bottom:.85rem">Soluciones</h4>
+      <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem">
+        <li><a href="/blog/" style="color:rgba(255,255,255,.75);text-decoration:none">Blog</a></li>
+        <li><a href="/#problemas" style="color:rgba(255,255,255,.75);text-decoration:none">Problemas que resolvemos</a></li>
+        <li><a href="/#precios" style="color:rgba(255,255,255,.75);text-decoration:none">Planes</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 style="color:var(--cyan);font-size:.95rem;margin-bottom:.85rem">Contacto</h4>
+      <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem">
+        <li style="color:rgba(255,255,255,.75)">Caracas, Venezuela</li>
+        <li><a href="mailto:info@solveitvzla.com" style="color:rgba(255,255,255,.75);text-decoration:none">info@solveitvz

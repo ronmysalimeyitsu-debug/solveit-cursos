@@ -15,6 +15,17 @@ El alcance final y el orden de prioridades los define Khris. Si tienes dudas, pr
 
 **Tecnología:** PHP 8.3 y MariaDB, sin Node.js en el servidor, porque debe correr en el hosting compartido de Hostinger. Puedes usar Composer, pero consulta antes de agregar cada librería: cada una es algo más que mantener y desplegar.
 
+## La landing en tu computadora
+
+Al levantar el entorno tienes dos sitios:
+
+- http://localhost:8090 es una **réplica de solveitvzla.com** tal como está hoy: la portada, el blog, los estilos y el menú. Úsala para que el módulo se vea y se sienta igual que el sitio (colores, tipografías, header y footer) y para ver por dónde entra el usuario a los cursos.
+- http://localhost:8080 es **el módulo de cursos**: tu trabajo.
+
+La réplica es de solo consulta. El chat responde un simulador y las analíticas están apagadas, así que puedes probar sin miedo: nada llega a Kommo ni a las métricas reales. Siguen siendo reales los enlaces a WhatsApp, Instagram y Calendly; no agendes citas de prueba.
+
+Si el módulo necesita un cambio en la landing, por ejemplo agregar "Cursos" al menú o un botón en la portada, pruébalo en `landing/` y descríbelo en el PR. Khris lo aplica en el sitio real. La carpeta se regenera completa cada vez que se actualiza la réplica, así que no guardes ahí trabajo que no esté en un PR.
+
 ## Cómo trabajas
 
 1. **Todo se desarrolla y se prueba en tu computadora**, con el entorno de Docker del README. Nada se prueba directamente en el hosting.

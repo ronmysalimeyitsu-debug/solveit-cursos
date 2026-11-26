@@ -1,0 +1,60 @@
+Options -Indexes
+RewriteEngine On
+RewriteBase /
+
+# Canonicalización: www -> sin www (301) para consolidar señales SEO y evitar
+# contenido duplicado. Preserva https y la ruta solicitada.
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
+# /pulso/[token] → sirve pulso.html internamente (URL queda limpia para el cliente)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^pulso/([a-zA-Z0-9_-]+)/?$ /pulso.html?token=$1 [L,QSA]
+
+# /pulso/ sin token → sirve pulso.html sin parámetro; el JS detecta y muestra error
+RewriteRule ^pulso/?$ /pulso.html [L]
+
+# /wa → redirige a WhatsApp (bypass del proxy de Kommo Salesbot)
+RewriteRule ^wa/?$ https://wa.me/584121088384 [R=302,L]
+
+# ── Material interno: no debe servirse por HTTP ─────────────────────────────
+# El hosting publica el repositorio completo, así que sin estas reglas quedan
+# legibles por URL los scripts de automatización, los workflows de GitHub
+# Actions y notas internas como "Codigo python/CONTEXTO_SOLVEIT.md".
+# El sitio no enlaza ningún .md/.json/.txt salvo robots.txt, que se exceptúa.
+<FilesMatch "\.(md|py|yml|yaml|json|txt|lock|log|ini|bak|sample)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Archivos que empiezan por punto (.gitignore, .env, .htpasswd...). No tienen
+# extension, asi que la regla de arriba no los alcanza.
+<FilesMatch "^\.">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<Files "robots.txt">
+    <IfModule mod_authz_core.c>
+        Require all granted
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Allow from all
+    </IfModule>
+</Files>
+
+# Carpetas de trabajo que nunca deben exponerse (el espacio de "Codigo python"
+# puede llegar codificado como %20 o como +).
+RedirectMatch 404 "(?i)^/(\.github|\.git|Codigo(%20|\+|\s)python)/"

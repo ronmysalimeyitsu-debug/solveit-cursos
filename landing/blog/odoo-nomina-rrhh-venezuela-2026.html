@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Odoo Nómina y RRHH en Venezuela: cómo adaptarlo a la LOTTT sin volverte loco | SolveIT Venezuela</title>
+  <meta name="description" content="Qué hace falta para que la nómina de Odoo cumpla con la legislación laboral venezolana: prestaciones sociales, bono de alimentación, vacaciones, utilidades y el manejo de sueldos indexados."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="/blog/odoo-nomina-rrhh-venezuela-2026.html"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="/blog/odoo-nomina-rrhh-venezuela-2026.html"/>
+  <meta property="og:title" content="Odoo Nómina y RRHH en Venezuela: cómo adaptarlo a la LOTTT sin volverte loco"/>
+  <meta property="og:description" content="Qué hace falta para que la nómina de Odoo cumpla con la legislación laboral venezolana: prestaciones sociales, bono de alimentación, vacaciones, utilidades y el manejo de sueldos indexados."/>
+  <meta property="og:image" content="/og-solveit.jpg"/>
+  <meta property="og:site_name" content="SolveIT Venezuela"/>
+  <meta property="article:published_time" content="2026-09-25"/>
+  <meta property="article:author" content="SolveIT Venezuela"/>
+  <meta property="article:section" content="ERP"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Odoo Nómina y RRHH en Venezuela: cómo adaptarlo a la LOTTT sin volverte loco",
+    "description": "Qué hace falta para que la nómina de Odoo cumpla con la legislación laboral venezolana: prestaciones sociales, bono de alimentación, vacaciones, utilidades y el manejo de sueldos indexados.",
+    "author": {
+      "@type": "Organization",
+      "name": "SolveIT Venezuela",
+      "url": "https://solveitvzla.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SolveIT Venezuela",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "/favicon-96x96.png"
+      }
+    },
+    "datePublished": "2026-09-25",
+    "dateModified": "2026-09-25",
+    "url": "/blog/odoo-nomina-rrhh-venezuela-2026.html",
+    "inLanguage": "es",
+    "keywords": ["Odoo nomina Venezuela", "software nomina LOTTT", "sistema de recursos humanos Venezuela", "calculo prestaciones sociales software", "Odoo RRHH empresas venezolanas"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Odoo calcula prestaciones sociales según la LOTTT?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El módulo estándar de Odoo no incluye el cálculo de prestaciones sociales bajo la LOTTT de Venezuela. Sin embargo, mediante una localización personalizada se pueden configurar las reglas salariales para calcular automáticamente los 15 días por trimestre de antigüedad, los 2 días adicionales por año trabajado, y el depósito mensual en fideicomiso o contabilidad de la empresa. En SolveIT Venezuela desarrollamos esta parametrización para que el sistema genere los reportes correctos según la legislación venezolana vigente."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo se maneja la indexación de sueldos en Odoo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En Venezuela, donde muchas empresas manejan sueldos referenciados en USD pero pagados en bolívares, Odoo puede configurarse para trabajar con una tasa de cambio que se actualiza automáticamente (vía API del BCV o manual). Esto permite que el sistema calcule el monto en bolívares al momento del pago manteniendo el sueldo base en dólares. Además, se pueden programar ajustes automáticos por inflación o decretos presidenciales de aumento de salario mínimo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿La nómina de Odoo incluye bono de alimentación y utilidades?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El módulo base de Odoo Payroll no contempla el bono de alimentación (cestaticket) ni las utilidades como conceptos predefinidos para Venezuela. Sin embargo, ambos beneficios pueden agregarse mediante reglas salariales personalizadas: el bono de alimentación calculado según la ONAPRE (actualmente entre 25% y 100% de la Unidad Tributaria por día trabajado) y las utilidades entre 15 y 120 días de salario según lo que pague tu empresa. La localización venezolana configura estos conceptos correctamente."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué tan difícil es localizar la nómina de Odoo para Venezuela?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La localización requiere conocimiento profundo tanto de Odoo como de la legislación laboral venezolana (LOTTT). Se deben crear aproximadamente 15-20 reglas salariales adicionales, configurar las categorías de deducciones (IVSS, paro forzoso, FAOV, INCES), establecer los cálculos de vacaciones fraccionadas y programar los anticipos de prestaciones. Un implementador certificado en Venezuela puede completar esta parametrización en 2-4 semanas dependiendo de la complejidad de la estructura salarial de tu empresa."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Sirve Odoo Nómina para empresas de menos de 20 empleados?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, Odoo Nómina es perfectamente viable para PYMES venezolanas con menos de 20 empleados. De hecho, la automatización del cálculo de prestaciones sociales, vacaciones y utilidades ahorra tiempo significativo comparado con hacerlo en Excel. El costo de la localización venezolana (entre 800 USD y 1.500 USD dependiendo de la complejidad) se recupera rápidamente al eliminar errores de cálculo y reducir las horas que tu contador dedica a procesar la nómina manualmente cada quincena."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png"/>
+  <link rel="icon" sizes="any" href="/favicon.ico"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+  <meta name="theme-color" content="#282E6A"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../styles.css"/>
+  <link rel="stylesheet" href="blog.css"/>
+  <script defer src="/analytics.js"></script>
+</head>
+<body>
+
+<header id="header">
+<div class="container header-inner">
+  <a class="logo-wrap" href="/" style="display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font-family:var(--font-head)">
+    <span style="background:linear-gradient(135deg,var(--cyan-deep),var(--navy));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:1.15rem;font-weight:800;letter-spacing:-.02em">SOLVE<span style="-webkit-text-fill-color:var(--cyan)">IT</span></span>
+    <span style="color:var(--cyan);font-size:.62rem;font-weight:700;letter-spacing:.18em;margin-left:.15rem;border-left:1.5px solid rgba(0,176,240,.35);padding-left:.5rem">Venezuela</span>
+  </a>
+  <nav>
+    <a href="/#problemas">Problemas</a>
+    <a href="/#metodologia">Metodología</a>
+    <a href="/#casos">Casos</a>
+    <a href="/#precios">Planes</a>
+    <a href="#faq">FAQ</a>
+    <a href="/blog/" style="color:var(--cyan);font-weight:600">Blog</a>
+    <a class="nav-cta" href="/#contacto">Habla con nosotros</a>
+  </nav>
+  <button aria-label="Menú" class="hamburger" id="ham"><span></span><span></span><span></span></button>
+</div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <button class="close-nav" id="closeNav">✕</button>
+  <a class="mlink" href="/#problemas">Problemas</a>
+  <a class="mlink" href="/#metodologia">Metodología</a>
+  <a class="mlink" href="/#casos">Casos</a>
+  <a class="mlink" href="/#precios">Planes</a>
+  <a class="mlink" href="#faq">FAQ</a>
+  <a class="mlink" href="/blog/">Blog</a>
+  <a class="btn btn-cyan mlink" href="/#contacto" style="margin-top:.5rem">Habla con nosotros</a>
+</div>
+
+<main>
+<section class="blog-hero">
+  <div class="container blog-hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Inicio</a>
+      <span class="breadcrumb-sep">›</span>
+      <a href="/blog/">Blog</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Odoo Nómina Venezuela LOTTT</span>
+    </div>
+    <span class="article-cat-tag">ERP</span>
+    <h1>Odoo Nómina y RRHH en Venezuela: cómo adaptarlo a la LOTTT sin volverte loco</h1>
+    <div class="article-meta" style="margin-top:1rem">
+      <span class="article-meta-author">SolveIT Venezuela</span>
+      <span>25 de septiembre, 2026</span>
+      <span>8 min lectura</span>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="article-layout">
+    <article class="article-main">
+      <div class="article-prose">
+
+        <p>Procesar la nómina en Venezuela es un dolor de cabeza que ningún software genérico resuelve de fábrica. Entre las prestaciones sociales con su cálculo trimestral, los cestatickets, las deducciones del IVSS y el FAOV, y los sueldos que muchas empresas manejan indexados en USD pero pagan en bolívares, necesitas un sistema que entienda las reglas del juego venezolano. Odoo tiene un módulo de nómina robusto, pero requiere localización seria para cumplir con la LOTTT. Aquí te explicamos exactamente qué hace falta.</p>
+
+        <h2 id="problema-nomina-venezuela">El problema real: por qué los sistemas de nómina genéricos fallan en Venezuela</h2>
+
+        <p>La Ley Orgánica del Trabajo, los Trabajadores y las Trabajadoras (LOTTT) tiene particularidades que no existen en otros países de Latinoamérica. Las prestaciones sociales venezolanas son únicas: 15 días de salario por cada trimestre de antigüedad más 2 días adicionales acumulativos por año, hasta un máximo de 30 días adicionales. Ningún software internacional trae esto configurado.</p>
+
+        <p>Además, las empresas venezolanas enfrentan la realidad de una economía dolarizada de facto. Muchos empleadores pactan sueldos en USD pero pagan en bolívares al tipo de cambio del BCV del día de pago. Esto significa que el software debe manejar multimoneda de manera flexible, no como un capricho contable sino como necesidad operativa. Y luego están las deducciones: IVSS (4% del trabajador, 9-11% del patrono), paro forzoso, FAOV, INCES patronal. Cada una con sus topes y bases de cálculo específicas.</p>
+
+        <p>El resultado: la mayoría de las PYMES venezolanas terminan haciendo la nómina en Excel. Funciona, pero es propenso a errores, consume horas del contador y se vuelve insostenible cuando la empresa crece más allá de 15 empleados.</p>
+
+        <h2 id="odoo-nomina-base">Qué trae Odoo Payroll de fábrica (y qué le falta para Venezuela)</h2>
+
+        <p>El módulo Odoo Payroll (disponible en Odoo Enterprise) es bastante potente. Incluye gestión de contratos, estructuras salariales configurables, reglas de cálculo personalizables, y un motor de nóminas que puede procesar desde una empresa de 5 empleados hasta una de 500. El problema es que viene "vacío" para Venezuela.</p>
+
+        <p>De fábrica, Odoo no incluye:</p>
+
+        <ul>
+          <li>Cálculo automático de prestaciones sociales según la LOTTT</li>
+          <li>Bono de alimentación (cestaticket) parametrizado con los valores vigentes</li>
+          <li>Deducciones del IVSS, paro forzoso, FAOV e INCES configuradas</li>
+          <li>Cálculo de vacaciones venezolanas (15 días hábiles + 1 día adicional por año)</li>
+          <li>Utilidades según los 15 a 120 días que establece la ley</li>
+          <li>Manejo de sueldos indexados en USD con pago en bolívares</li>
+          <li>Reportes para el Ministerio del Trabajo ni formatos para liquidaciones</li>
+        </ul>
+
+        <p>Todo esto hay que construirlo. La buena noticia es que la arquitectura de Odoo lo permite perfectamente. La pregunta es: ¿quién lo hace?</p>
+
+        <div class="highlight-box">
+          <p><strong>Dato clave:</strong> Una localización completa de Odoo Nómina para Venezuela incluye aproximadamente 20-25 reglas salariales personalizadas, 4-5 categorías de deducciones legales y al menos 3 reportes específicos (recibo de pago, liquidación de prestaciones, constancia de trabajo). El costo de esta parametrización oscila entre 800 USD y 1.500 USD dependiendo de la complejidad de tu estructura salarial.</p>
+        </div>
+
+        <h2 id="prestaciones-sociales-odoo">Cómo configurar el cálculo de prestaciones sociales en Odoo según la LOTTT</h2>
+
+        <p>Las prestaciones sociales son el concepto más complejo de parametrizar porque tienen varias capas. Según el artículo 142 de la LOTTT, el trabajador acumula 15 días de salario cada trimestre de servicio (depositados en fideicomiso o en la contabilidad de la empresa) más 2 días adicionales por cada año de antigüedad a partir del segundo año, hasta un máximo de 30 días adicionales.</p>
+
+        <p>En Odoo, esto se configura mediante reglas salariales que:</p>
+
+        <ol>
+          <li><strong>Calculan el salario integral:</strong> El salario base más la alícuota del bono vacacional (según los días que correspondan al trabajador) más la alícuota de utilidades (según el porcentaje que pague la empresa).</li>
+          <li><strong>Determinan los días a depositar:</strong> 15 días por trimestre más los días adicionales acumulados según antigüedad.</li>
+          <li><strong>Registran el pasivo:</strong> El sistema genera automáticamente el asiento contable de la provisión de prestaciones, ya sea mensual o trimestral según como lo configure tu contador.</li>
+        </ol>
+
+        <p>La clave está en que el salario integral se recalcula cada vez que hay un aumento salarial, porque las prestaciones deben calcularse con el último salario devengado. Un software de nómina LOTTT bien configurado hace este recálculo automáticamente.</p>
+
+        <blockquote>
+          <p>"Hemos implementado Odoo Nómina en empresas venezolanas desde distribuidoras con 8 empleados hasta empresas de manufactura con más de 60 trabajadores. La localización correcta no solo automatiza el cálculo, sino que da tranquilidad al empresario en caso de una inspectoría del Ministerio del Trabajo."</p>
+          <cite>— Equipo SolveIT Venezuela</cite>
+        </blockquote>
+
+        <h2 id="indexacion-sueldos-usd">Manejo de sueldos indexados en USD: la realidad venezolana</h2>
+
+        <p>Vamos a hablar sin rodeos: en Venezuela, la mayoría de las empresas formales pactan los sueldos en dólares. El trabajador recibe su pago en bolívares al tipo de cambio vigente (usualmente BCV, aunque algunas empresas usan la tasa de la Banca Digital). Esto crea un desafío técnico que pocos sistemas manejan bien.</p>
+
+        <p>En Odoo, la solución es configurar el contrato del empleado con el salario en USD como referencia, y utilizar el módulo de multicompañía/multimoneda junto con una integración que actualice la tasa BCV automáticamente. Cuando corres la nómina, el sistema calcula el monto en bolívares usando la tasa del día (o la tasa que tú definas como política de empresa).</p>
+
+        <p>Esto es crucial no solo para el pago quincenal, sino para el cálculo de prestaciones sociales. La ley establece que las prestaciones se calculan con el último salario devengado, así que si el empleado gana 500 USD mensuales y la tasa cambia, el valor en bolívares de sus prestaciones también cambia. El sistema debe manejar esto correctamente.</p>
+
+        <p>Para una empresa venezolana mediana, configurar correctamente el manejo de sueldos en USD dentro de Odoo cuesta aproximadamente 300 USD adicionales sobre la localización base. Es una inversión que evita errores costosos en liquidaciones y auditorías.</p>
+
+        <h2 id="bono-alimentacion-utilidades">Bono de alimentación, vacaciones y utilidades: los otros conceptos críticos</h2>
+
+        <p>El bono de alimentación (cestaticket) en Venezuela se calcula según la Unidad Tributaria y las normativas de la ONAPRE. Actualmente, las empresas pueden pagarlo entre un 25% y un 100% de la UT por día trabajado. En Odoo, esto se configura como una regla salarial no gravable que calcula automáticamente según los días del período.</p>
+
+        <p>Las vacaciones venezolanas también tienen su particularidad: 15 días hábiles de disfrute más 1 día adicional por cada año de servicio hasta un máximo de 15 días adicionales. El bono vacacional es de 15 días de salario más 1 día adicional por año. Todo esto debe calcularse correctamente para el pago y también para la provisión de vacaciones fraccionadas.</p>
+
+        <p>Las utilidades son quizás el concepto más variable porque dependen de la política de cada empresa (entre 15 y 120 días de salario según el artículo 131 de la LOTTT). Lo importante es que el sistema permita configurar fácilmente el número de días que paga tu empresa y calcule automáticamente tanto el pago anual como la alícuota mensual que afecta el salario integral para prestaciones.</p>
+
+        <h2 id="deducciones-legales">Deducciones obligatorias: IVSS, paro forzoso, FAOV, INCES</h2>
+
+        <p>Las deducciones legales en Venezuela tienen topes y bases de cálculo específicas que cambian según decretos gubernamentales. Un sistema de recursos humanos Venezuela bien configurado debe manejar:</p>
+
+        <ul>
+          <li><strong>IVSS:</strong> 4% del trabajador sobre el salario normal (con tope de 5 salarios mínimos) y 9-11% del patrono según el riesgo de la actividad económica.</li>
+          <li><strong>Paro forzoso (RPEL):</strong> 0,5% del trabajador y 2% del patrono sobre el mismo salario base del IVSS.</li>
+          <li><strong>FAOV:</strong> 0,5% del trabajador y 2% del patrono sin tope salarial.</li>
+          <li><strong>INCES:</strong> 2% patronal sobre la nómina bruta trimestral (no hay aporte del trabajador).</li>
+        </ul>
+
+        <p>En Odoo, cada una de estas deducciones se configura como una categoría separada con su regla de cálculo. La parametrización correcta no solo descuenta los montos del recibo de pago, sino que genera los asientos contables correspondientes y puede incluso alertar cuando hay cambios en los parámetros legales.</p>
+
+        <div class="article-cta-box">
+          <h3>¿Necesitas localizar Odoo Nómina para tu empresa venezolana?</h3>
+          <p>En SolveIT Venezuela somos implementadores certificados de Odoo con experiencia específica en la localización de nómina según la LOTTT. Te configuramos todo: prestaciones sociales, cestaticket, deducciones legales y manejo de sueldos en USD.</p>
+          <a class="btn btn-cyan" href="/#contacto">Solicita tu consultoría gratuita</a>
+        </div>
+
+        <h2 id="community-vs-enterprise">Odoo Community vs Enterprise para nómina: ¿cuál necesitas?</h2>
+
+        <p>El módulo de Payroll completo solo está disponible en Odoo Enterprise, que tiene un costo de licencia anual (aproximadamente 24 USD por usuario por mes en el plan estándar). Si estás evaluando <a href="odoo-community-vs-enterprise-venezuela-2026.html">Odoo Community vs Enterprise para Venezuela</a>, este es un factor decisivo si la nómina es prioritaria para ti.</p>
+
+        <p>Existe una versión Community del módulo de nómina mantenida por la comunidad OCA (Odoo Community Association), pero requiere más trabajo de configuración y no tiene el soporte oficial. Para empresas venezolanas pequeñas (menos de 10 empleados) que quieren minimizar costos, puede ser viable, pero la localización termina costando lo mismo o más que la licencia Enterprise.</p>
+
+        <p>Nuestra recomendación: si tienes más de 10 empleados y la nómina es un proceso mensual significativo para tu empresa, Odoo Enterprise es la opción correcta. Si quieres explorar los costos completos, revisa nuestra guía sobre <a href="cuanto-cuesta-implementar-odoo-venezuela-2026.html">cuánto cuesta implementar Odoo en Venezuela</a>.</p>
+
+        <h2 id="faq">Preguntas frecuentes sobre Odoo Nómina en Venezuela</h2>
+
+        <h3>¿Odoo calcula prestaciones sociales según la LOTTT?</h3>
+        <p>El módulo estándar de Odoo no incluye el cálculo de prestaciones sociales bajo la LOTTT. Sin embargo, mediante una localización personalizada se configuran las reglas para calcular los 15 días trimestrales, los 2 días adicionales por año y el registro contable correspondiente. En SolveIT Venezuela hemos desarrollado esta parametrización completa que genera los reportes correctos para auditorías e inspectorías del Ministerio del Trabajo.</p>
+
+        <h3>¿Cómo se maneja la indexación de sueldos en Odoo?</h3>
+        <p>Odoo puede configurarse para manejar sueldos referenciados en USD con pago en bolívares. Se integra una actualización automática de la tasa BCV (o la tasa que use tu empresa) y el sistema calcula el monto en bolívares al momento de procesar la nómina. Esto es fundamental para empresas venezolanas donde el 80% de los sueldos profesionales se pactan en dólares aunque el pago formal sea en moneda local.</p>
+
+        <h3>¿La nómina de Odoo incluye bono de alimentación y utilidades?</h3>
+        <p>No de fábrica. El bono de alimentación (cestaticket) y las utilidades se agregan mediante reglas salariales personalizadas durante la localización venezolana. El cestaticket se configura según la normativa vigente de la ONAPRE, y las utilidades según los días que pague tu empresa (entre 15 y 120 días conforme a la LOTTT).</p>
+
+        <h3>¿Qué tan difícil es localizar la nómina de Odoo para Venezuela?</h3>
+        <p>Requiere conocimiento profundo de Odoo y de la legislación laboral venezolana. Se deben crear 15-20 reglas salariales adicionales, configurar las categorías de deducciones legales y programar los cálculos de vacaciones, utilidades y prestaciones. Un implementador certificado puede completar esta localización en 2-4 semanas. El costo típico oscila entre 800 USD y 1.500 USD dependiendo de la complejidad de tu estructura salarial.</p>
+
+        <h3>¿Sirve Odoo Nómina para empresas de menos de 20 empleados?</h3>
+        <p>Absolutamente sí. De hecho, la automatización del cálculo de prestaciones y deducciones legales beneficia especialmente a las PYMES venezolanas que actualmente procesan la nómina en Excel. El costo de la localización se recupera rápidamente al eliminar errores de cálculo y reducir las horas que tu contador dedica a la nómina cada quincena. Hemos implementado Odoo Nómina en empresas venezolanas desde 5 hasta 80 empleados con excelentes resultados.</p>
+
+        <h2 id="conclusion">Conclusión: vale la pena localizar Odoo para nómina en Venezuela</h2>
+
+        <p>Procesar la nómina con un sistema que entiende la LOTTT no es un lujo, es una necesidad operativa y legal. Odoo, correctamente localizado, te da el control total sobre el proceso: desde el cálculo automático de prestaciones sociales hasta el manejo de sueldos indexados en USD y las deducciones del IVSS. El costo de la localización (entre 800 USD y 1.500 USD) se paga solo en el primer año al eliminar errores, reducir tiempo administrativo y tener la documentación lista para cualquier inspectoría.</p>
+
+        <p>Si ya usas Odoo para contabilidad o inventario (puedes ver nuestra <a href="odoo-erp-venezuela-guia-completa-2026.html">guía completa de Odoo ERP para Venezuela</a>), agregar el módulo de nómina localizado es la decisión lógica. Todo integrado, sin duplicar datos, con reportes que se generan automáticamente. Esa es la promesa de un ERP bien implementado.</p>
+
+      </div>
+    </article>
+
+    <aside class="article-sidebar">
+      <div class="sidebar-card">
+        <h4>En este artículo</h4>
+        <nav class="toc-list">
+          <a href="#problema-nomina-venezuela">El problema real de la nómina en Venezuela</a>
+          <a href="#odoo-nomina-base">Qué trae Odoo Payroll de fábrica</a>
+          <a href="#prestaciones-sociales-odoo">Cálculo de prestaciones sociales</a>
+          <a href="#indexacion-sueldos-usd">Manejo de sueldos en USD</a>
+          <a href="#bono-alimentacion-utilidades">Cestaticket, vacaciones y utilidades</a>
+          <a href="#deducciones-legales">Deducciones IVSS, FAOV, INCES</a>
+          <a href="#community-vs-enterprise">Community vs Enterprise</a>
+          <a href="#faq">Preguntas frecuentes</a>
+          <a href="#conclusion">Conclusión</a>
+        </nav>
+      </div>
+      <div class="sidebar-card">
+        <h4>¿Listo para implementarlo?</h4>
+        <p style="font-size:.82rem;color:var(--text-body);margin-bottom:1rem">Somos partners certificados en Venezuela. Agenda tu consultoría gratuita.</p>
+        <a class="btn btn-cyan" href="/#contacto" style="width:100%;text-align:center;display:block">Hablar con un experto</a>
+      </div>
+      <div class="sidebar-card">
+        <h4>Etiquetas</h4>
+        <div class="sidebar-tags">
+          <span class="sidebar-tag">Odoo</span>
+          <span class="sidebar-tag">Nómina Venezuela</span>
+          <span class="sidebar-tag">LOTTT</span>
+          <span class="sidebar-tag">Prestaciones sociales</span>
+          <span class="sidebar-tag">RRHH</span>
+          <span class="sidebar-tag">Software contable
