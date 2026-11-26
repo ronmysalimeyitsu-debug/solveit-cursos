@@ -1,0 +1,8 @@
+# Red de seguridad. La raíz web correcta es public/.
+#
+# En Hostinger la carpeta de un subdominio suele quedar dentro de public_html,
+# así que también se alcanza por solveitvzla.com/<carpeta>/. Sin esta regla,
+# solveitvzla.com/<carpeta>/.env serviría las claves. Aquí solo pasa public/.
+RewriteEngine On
+RewriteRule ^public/ - [L]
+RewriteRule ^ - [F]

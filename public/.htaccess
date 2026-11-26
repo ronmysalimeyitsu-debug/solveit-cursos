@@ -1,0 +1,7 @@
+Options -Indexes
+
+RewriteEngine On
+
+# No servir archivos ni carpetas ocultas (.env, .git, ...) aunque terminen aquí por error.
+# Se deja pasar .well-known/ porque Hostinger lo usa para renovar el certificado SSL.
+RewriteRule (^|/)\.(?!well-known/) - [F]
