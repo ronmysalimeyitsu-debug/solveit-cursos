@@ -1,6 +1,6 @@
 # Cursos SolveIT
 
-Módulo de cursos para solveitvzla.com: catálogo, cuentas de usuario y pagos con PayPal.
+Módulo de cursos para solveitvzla.com: catálogo, cuentas con verificación de correo y límites de intentos, pagos con **Stripe Checkout Sessions**, **PayPal Smart Buttons** y **Binance Pay API v3 (USDT)**, multimedia protegida fuera de `public/`, panel de administración con **2FA** y **Estudio de Demo Interactiva con simuladores locales (`/simulador/`)**.
 
 **Si eres el pasante, lee primero [GUIA-PASANTE.md](GUIA-PASANTE.md).**
 
@@ -15,7 +15,7 @@ No hace falta instalar PHP ni MySQL. Corren dentro de Docker con las mismas vers
 ## Arrancar en local
 
 ```
-git clone https://github.com/khriscito/solveit-cursos.git
+git clone https://github.com/ronmysalimeyitsu-debug/solveit-cursos.git
 cd solveit-cursos
 cp .env.example .env
 docker compose up -d --build
@@ -26,10 +26,35 @@ Luego abre http://localhost:8080/salud.php. Debe responder `"ok": true`. Si `pay
 | Qué | Dónde | Notas |
 |---|---|---|
 | El módulo de cursos | http://localhost:8080 | Los cambios en el código se ven al recargar, sin reiniciar nada |
+| Panel de administración | http://localhost:8080/admin/ | Requiere rol `admin` (creado solo por CLI) + código 2FA en Mailpit |
+| Simulador Binance Pay (USDT) | Solo local (`BINANCE_MODE=simulator`) | Se abre automáticamente al elegir pagar en USDT en `/curso.php` |
+| Estudio de Demo / Simuladores | http://localhost:8080/simulador/ | Solo local (`APP_ENV=local`): Stripe, PayPal, Binance y bandeja de correo |
 | Réplica de solveitvzla.com | http://localhost:8090 | La landing actual, para ver cómo encaja el módulo. Chat y analíticas desactivados. Ver [landing/LEEME.md](landing/LEEME.md) |
 | Correos enviados | http://localhost:8025 | Mailpit: todo correo que envíe la app cae aquí, nada sale a internet |
 | Base de datos (web) | http://localhost:8081 | Adminer. Servidor `db`, usuario y clave los de tu `.env` |
 | Base de datos (programa) | `localhost:3307` | Para HeidiSQL, DBeaver, etc. |
+
+### Crear el primer administrador (solo CLI, nunca por la web)
+
+```bash
+docker compose exec app php scripts/crear-admin.php admin@example.com "Admin SolveIT"
+```
+
+Al iniciar sesión en `/login.php`, recibirás el código 2FA de 6 dígitos en Mailpit (`http://localhost:8025`).
+
+## Demo rápida en Windows sin Docker (Simuladores 100% locales)
+
+Si quieres probar o presentar el proyecto sin cuentas externas ni Docker (usando `E:\xampp` en modo aislado sin modificar su configuración global):
+
+1. Haz doble clic en **`INICIAR-DEMO.bat`** (o ejecuta `pwsh -File scripts/iniciar-pruebas-locales.ps1 -OpenBrowser`).
+2. Se abrirá automáticamente **`http://localhost:8080/simulador/`** con botones de 1 clic para reiniciar la demo, probar bloqueo sin verificar correo, pagar con los simuladores de Stripe / PayPal / Binance Pay (USDT) y entrar al Panel Admin con 2FA usando la bandeja local `http://localhost:8080/simulador/correos.php`.
+3. Para ejecutar las 57 pruebas automatizadas E2E:
+
+```powershell
+& "E:\xampp\php\php.exe" -n -c "storage/local_runtime/php.ini" "scripts/probar-simuladores.php"
+```
+
+4. Para apagar los servidores locales, haz doble clic en **`DETENER-DEMO.bat`** (o ejecuta `pwsh -File scripts/detener-pruebas-locales.ps1`).
 
 ## Comandos útiles
 
