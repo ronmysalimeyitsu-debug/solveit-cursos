@@ -1,4 +1,4 @@
-﻿# Inicia el entorno local aislado de pruebas (PHP + MariaDB de E:\xampp) sin tocar la config global.
+# Inicia el entorno local aislado de pruebas (PHP + MariaDB de E:\xampp) sin tocar la config global.
 param(
     [switch]$Wait,
     [switch]$OpenBrowser

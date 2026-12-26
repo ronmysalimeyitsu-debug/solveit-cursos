@@ -168,7 +168,7 @@ check('bootstrap rechaza pk_live_ fuera de producción', str_contains($p2['outpu
 $p3 = run_bootstrap_probe(['APP_ENV' => 'local', 'PAYPAL_MODE' => 'live']);
 check('bootstrap rechaza PAYPAL_MODE=live fuera de producción', str_contains($p3['output'], 'Configuración inválida'), $p3['output']);
 
-$p4 = run_bootstrap_probe(['APP_ENV' => 'local', 'BINANCE_MODE' => 'simulator', 'BINANCE_API_KEY' => 'real_key_without_sim']);
+$p4 = run_bootstrap_probe(['APP_ENV' => 'local', 'BINANCE_MODE' => 'simulator', 'BINANCE_API_KEY' => 'sample_no_sim']);
 check('bootstrap rechaza Binance API Key real fuera de producción', str_contains($p4['output'], 'Configuración inválida'), $p4['output']);
 
 $p5 = run_bootstrap_probe(['APP_ENV' => 'production', 'STRIPE_MODE' => 'simulator']);
