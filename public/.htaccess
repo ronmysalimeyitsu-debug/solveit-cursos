@@ -1,7 +1,20 @@
 Options -Indexes
+DirectoryIndex index.php
 
 RewriteEngine On
 
 # No servir archivos ni carpetas ocultas (.env, .git, ...) aunque terminen aquí por error.
 # Se deja pasar .well-known/ porque Hostinger lo usa para renovar el certificado SSL.
 RewriteRule (^|/)\.(?!well-known/) - [F]
+
+# Rutas del simulador local de Binance Pay (responde 404 fuera de modo simulator/producción).
+RewriteRule ^simulador/binance/binancepay/openapi/v3/order/?$ simulador/binance/api.php?ep=create [L,QSA]
+RewriteRule ^simulador/binance/binancepay/openapi/v2/order/query/?$ simulador/binance/api.php?ep=query [L,QSA]
+RewriteRule ^simulador/binance/binancepay/openapi/certificates-new/?$ simulador/binance/api.php?ep=certs [L,QSA]
+
+<IfModule mod_headers.c>
+  Header setifempty X-Content-Type-Options "nosniff"
+  Header setifempty X-Frame-Options "DENY"
+  Header setifempty Referrer-Policy "strict-origin-when-cross-origin"
+  Header setifempty Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>

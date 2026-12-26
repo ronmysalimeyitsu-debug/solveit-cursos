@@ -10,6 +10,17 @@ credentials*.json
 /vendor/
 /node_modules/
 
+# ── Archivos temporales del simulador, caché y subidas locales ──
+/storage/binance_sim/
+/storage/stripe_sim/
+/storage/paypal_sim/
+/storage/mail_sim/
+/storage/local_runtime/
+/storage/cache/
+/storage/media/*
+!/storage/media/demos/
+!/storage/media/demos/**
+
 # ── Sistema y editores ──
 .DS_Store
 Thumbs.db
@@ -17,6 +28,7 @@ desktop.ini
 .vscode/
 .idea/
 *.swp
+~$*
 
 # ── Logs ──
 *.log

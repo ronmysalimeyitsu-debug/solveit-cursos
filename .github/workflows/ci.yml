@@ -32,7 +32,7 @@ jobs:
         run: docker compose up -d --build --wait
 
       - name: Revisar sintaxis PHP
-        run: docker compose exec -T app sh -c 'find public src -name "*.php" -print0 | xargs -0 -n1 php -l'
+        run: docker compose exec -T app sh -c 'find public src templates scripts -name "*.php" -print0 | xargs -0 -n1 php -l'
 
       - name: Probar /salud.php (base, correo, PayPal en sandbox)
         run: curl -fsS --retry 10 --retry-connrefused --retry-delay 2 http://localhost:8080/salud.php

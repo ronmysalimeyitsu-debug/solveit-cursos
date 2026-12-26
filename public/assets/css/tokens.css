@@ -1,0 +1,56 @@
+/*
+ * Design tokens oficiales de solveit-cursos.
+ * Tomados exclusivamente de landing/styles.css (réplica local de solveitvzla.com).
+ */
+
+:root {
+  /* Colores principales de marca (idénticos a landing/styles.css) */
+  --color-navy-950: #11153A;         /* --navy-darker: hero y secciones oscuras */
+  --color-navy-900: #1A1F50;         /* --navy-dark: títulos y superficies oscuras */
+  --color-navy-800: #282E6A;         /* --navy: CTA secundario y elementos de marca */
+  --color-navy-700: #3A4285;         /* --navy-light: fin de gradiente hero */
+  --color-footer-bg: #0D1033;        /* --text-dark: fondo oficial del footer */
+
+  --color-cyan-600: #0091C8;         /* --cyan-deep: hover / texto sobre fondo claro */
+  --color-cyan-500: #00B0F0;         /* --cyan: acento principal y link activo */
+  --color-cyan-200: #7DD8F7;         /* --cyan-mid: acentos cian sobre fondo oscuro */
+  --color-cyan-100: #E0F6FD;         /* --cyan-light: badges y fondos suaves */
+  --color-cyan-50: #EEF7FF;          /* --bg-accent: superficie acentuada suave */
+
+  --color-coral-500: #FF6B47;        /* --coral: eyebrows y alertas */
+  --color-coral-100: #FFE4DC;        /* --coral-light: fondo alertas coral */
+
+  /* Estados de landing/styles.css */
+  --color-amber-500: #F59E0B;        /* --amber: avisos y estado pendiente/en disputa */
+  --color-green-500: #10B981;        /* --green: confirmación y estado pagada/activa */
+
+  /* Superficies y neutros (idénticos a landing/styles.css) */
+  --color-bg-white: #fff;            /* --white / --bg */
+  --color-bg-subtle: #F7F9FD;        /* --bg-alt */
+  --color-border: #E4E8F5;           /* --border */
+  --color-divider: #E4E8F5;          /* --border */
+  --color-text-primary: #0D1033;     /* --text-dark */
+  --color-text-body: #3B4068;        /* --text-body */
+  --color-text-muted: #7880A4;       /* --text-muted */
+
+  /* Tipografía oficial de solveitvzla.com */
+  --font-head: 'Sora', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+
+  /* Radios y sombras (derivados de landing/styles.css) */
+  --radius-sm: 12px;                 /* --radius */
+  --radius-md: 12px;                 /* --radius */
+  --radius-card: 20px;               /* --radius-lg */
+  --radius-xl: 28px;                 /* --radius-xl */
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 2px 20px rgba(40, 46, 106, 0.08);   /* --shadow */
+  --shadow-card: 0 8px 40px rgba(40, 46, 106, 0.13); /* --shadow-lg */
+  --shadow-lg: 0 8px 40px rgba(40, 46, 106, 0.13);   /* --shadow-lg */
+  --shadow-cyan-glow: 0 4px 22px rgba(0, 176, 240, 0.45);
+  --shadow-navy-glow: 0 4px 22px rgba(40, 46, 106, 0.35);
+
+  /* Layout */
+  --header-height: 70px;
+  --container-max: 1180px;
+}
