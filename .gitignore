@@ -30,5 +30,8 @@ desktop.ini
 *.swp
 ~$*
 
+# ── Documentos Word personales de estudio (no subir al repo) ──
+*.docx
+
 # ── Logs ──
 *.log
