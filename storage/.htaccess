@@ -1,0 +1,2 @@
+# Bloqueo estricto: ningún archivo dentro de storage/ puede pedirse por web.
+Require all denied
